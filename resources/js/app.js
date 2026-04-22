@@ -1,5 +1,4 @@
 import '../css/app.css';
-import IMask from 'imask';
 
 import { gsap } from 'gsap';
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -580,7 +579,6 @@ document.addEventListener("DOMContentLoaded", () => {
 	initCounters();
 	initQuiz();
 	initQuizAnimation();
-	initPhoneMasks();
 	initDiagnosticTooltips();
 	initFAQ();
 	initReviews();
@@ -606,52 +604,491 @@ document.addEventListener("DOMContentLoaded", () => {
 	}
 });
 
-// Phone Mask via IMask — mask depends on active language from switcher
-const initPhoneMasks = () => {
-	const PHONE_MASKS = {
-		ru: { mask: '+{7} (000) 000-00-00', placeholder: '+7 (___) ___-__-__' },
-		kz: { mask: '+{7} (000) 000-00-00', placeholder: '+7 (___) ___-__-__' },
-		by: { mask: '+{375} (00) 000-00-00', placeholder: '+375 (__) ___-__-__' },
-		uk: { mask: '+{38} (000) 000-00-00', placeholder: '+38 (___) ___-__-__' },
-		pl: { mask: '+{48} 000 000 000', placeholder: '+48 ___ ___ ___' },
-		de: { mask: '+{49} 000 0000000', placeholder: '+49 ___ _______' },
-		lt: { mask: '+{370} 000 00000', placeholder: '+370 ___ _____' },
-		lv: { mask: '+{371} 00 000 000', placeholder: '+371 __ ___ ___' },
-		ee: { mask: '+{372} 0000 0000', placeholder: '+372 ____ ____' },
+const PHONE_CC_STORAGE = 'stashevsky_phone_cc';
+const PHONE_DEFAULT_CC = 'pl';
+
+/* Компактные inline SVG — флаги PL, RU, GB, UA (классические цвета) */
+const PHONE_FLAG_SVG = {
+	pl: '<svg class="phone-field__flag" viewBox="0 0 20 14" width="20" height="14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="20" height="7" fill="#fff"/><rect y="7" width="20" height="7" fill="#DC143C"/></svg>',
+	ru: '<svg class="phone-field__flag" viewBox="0 0 20 14" width="20" height="14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="20" height="4.67" fill="#fff"/><rect y="4.67" width="20" height="4.66" fill="#0039A6"/><rect y="9.33" width="20" height="4.67" fill="#D52B1E"/></svg>',
+	/* Упрощённый Union Jack (UK) */
+	gb: '<svg class="phone-field__flag" viewBox="0 0 20 14" width="20" height="14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="20" height="14" fill="#012169"/><path d="M0 0H2.2L20 11.8V14H17.8L0 2.2V0Z" fill="#fff"/><path d="M17.8 0H20V2.2L2.2 14H0V11.8L17.8 0Z" fill="#fff"/><path d="M0 0H1.1L20 13.2V14H18.9L0 0.8V0Z" fill="#C8102E"/><path d="M18.9 0H20V0.8L1.1 14H0V13.2L18.9 0Z" fill="#C8102E"/><rect x="8" width="4" height="14" fill="#fff"/><rect y="5" width="20" height="4" fill="#fff"/><rect x="8.8" width="2.4" height="14" fill="#C8102E"/><rect y="5.8" width="20" height="2.4" fill="#C8102E"/></svg>',
+	ua: '<svg class="phone-field__flag" viewBox="0 0 20 14" width="20" height="14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="20" height="7" fill="#0057B7"/><rect y="7" width="20" height="7" fill="#FFD700"/></svg>',
+};
+
+const PHONE_COUNTRIES = {
+	pl: { id: 'pl', code: '48', mask: '+{48} 000 000 000', localMask: '000 000 000' },
+	ru: { id: 'ru', code: '7', mask: '+{7} (000) 000-00-00', localMask: '(000) 000-00-00' },
+	gb: { id: 'gb', code: '44', mask: '+{44} 0000 000000', localMask: '0000 000000' },
+	ua: { id: 'ua', code: '380', mask: '+{380} (00) 000 00 00', localMask: '(00) 000 00 00' },
+};
+
+const PHONE_CC_ORDER = ['pl', 'ru', 'gb', 'ua'];
+
+const dialToLabel = (code) => (code === '7' ? '+7' : `+${code}`);
+
+const phoneBtnInnerHtml = (ccKey) => {
+	const c = PHONE_COUNTRIES[ccKey] || PHONE_COUNTRIES.pl;
+	const svg = PHONE_FLAG_SVG[ccKey] || PHONE_FLAG_SVG.pl;
+	return `${svg}<span class="phone-field__dial" data-dial="">${dialToLabel(c.code)}</span><span class="phone-field__chev" aria-hidden="true"></span>`;
+};
+
+const phoneOptionInnerHtml = (ccKey) => {
+	const c = PHONE_COUNTRIES[ccKey] || PHONE_COUNTRIES.pl;
+	const svg = PHONE_FLAG_SVG[ccKey] || PHONE_FLAG_SVG.pl;
+	return `${svg}<span class="phone-field__opt-dial">${dialToLabel(c.code)}</span>`;
+};
+
+const isWrapperSizeOrRadius = (c) => {
+	if (!c) return false;
+	if (c.startsWith('bg-')) return true;
+	if (c === 'h-full') return true;
+	if (/^h-/.test(c) || c.startsWith('h-[')) return true;
+	if (c === 'h-auto' || c === 'min-h-0' || c === 'max-h-full') return true;
+	if (/^(md|lg|xl):h-/.test(c) || /^(md|lg|xl):h-\[/.test(c) || /^(md|lg|xl):min-h-/.test(c) || /^(md|lg|xl):max-h-/.test(c)) return true;
+	if (/^rounded/.test(c)) return true;
+	return false;
+};
+
+const getStoredPhoneCc = () => {
+	return PHONE_DEFAULT_CC;
+};
+
+const setStoredPhoneCc = (id) => {
+	return id;
+};
+
+const PHONE_MASK_META = new Map();
+
+const getPhoneMaskMeta = (mask) => {
+	if (!mask) return { template: '', positions: [], maxDigits: 0 };
+	if (PHONE_MASK_META.has(mask)) return PHONE_MASK_META.get(mask);
+
+	let inFixedBlock = false;
+	let template = '';
+	const positions = [];
+
+	for (const ch of String(mask)) {
+		if (ch === '{') {
+			inFixedBlock = true;
+			continue;
+		}
+		if (ch === '}') {
+			inFixedBlock = false;
+			continue;
+		}
+		if (!inFixedBlock && ch === '0') {
+			positions.push(template.length);
+			template += '_';
+			continue;
+		}
+		template += ch;
+	}
+
+	const meta = { template, positions, maxDigits: positions.length };
+	PHONE_MASK_META.set(mask, meta);
+	return meta;
+};
+
+const phoneMaskToTemplate = (mask) => getPhoneMaskMeta(mask).template;
+
+const phoneGetLocalMask = (cfg) => cfg.localMask || cfg.mask;
+
+const phoneExtractLocalDigits = (value, cfg) => {
+	const meta = getPhoneMaskMeta(phoneGetLocalMask(cfg));
+	let digits = String(value || '').replace(/\D/g, '');
+
+	if (cfg.code && digits.startsWith(cfg.code)) {
+		digits = digits.slice(cfg.code.length);
+	}
+
+	return digits.slice(0, meta.maxDigits);
+};
+
+const phoneFormatDigits = (cfg, digits, showTemplate = true) => {
+	const meta = getPhoneMaskMeta(phoneGetLocalMask(cfg));
+	if (!digits.length && !showTemplate) return '';
+
+	const chars = meta.template.split('');
+	meta.positions.forEach((pos, idx) => {
+		if (digits[idx]) chars[pos] = digits[idx];
+		else if (!showTemplate) chars[pos] = '';
+	});
+
+	return chars.join('');
+};
+
+const phoneFormatByMask = (mask, digits, showTemplate = true) => {
+	const meta = getPhoneMaskMeta(mask);
+	if (!digits.length && !showTemplate) return '';
+
+	const chars = meta.template.split('');
+	meta.positions.forEach((pos, idx) => {
+		if (digits[idx]) chars[pos] = digits[idx];
+		else if (!showTemplate) chars[pos] = '';
+	});
+
+	return showTemplate ? chars.join('') : chars.join('').replace(/[\s()-]+$/g, '').trim();
+};
+
+const phoneNextCursorPos = (cfg, digitsLength) => {
+	const meta = getPhoneMaskMeta(phoneGetLocalMask(cfg));
+	if (!meta.positions.length) return 0;
+	if (digitsLength >= meta.maxDigits) return meta.template.length;
+	return meta.positions[digitsLength];
+};
+
+const phoneMoveCursor = (input, cfg, digitsLength) => {
+	const pos = phoneNextCursorPos(cfg, digitsLength);
+	requestAnimationFrame(() => {
+		try {
+			input.setSelectionRange(pos, pos);
+		} catch (e) {
+			/* empty */
+		}
+	});
+};
+
+const phoneSyncValidity = (input) => {
+	if (!input?._phone) return;
+
+	const { cfg, digits } = input._phone;
+	const maxDigits = getPhoneMaskMeta(phoneGetLocalMask(cfg)).maxDigits;
+
+	if (!digits.length) {
+		input.setCustomValidity(input.required ? 'Введите номер телефона' : '');
+		return;
+	}
+
+	if (digits.length < maxDigits) {
+		input.setCustomValidity('Введите номер полностью');
+		return;
+	}
+
+	input.setCustomValidity('');
+};
+
+const phoneRender = (input, showTemplate) => {
+	if (!input?._phone) return;
+	const { cfg, digits } = input._phone;
+	input.value = phoneFormatDigits(cfg, digits, showTemplate);
+	phoneSyncValidity(input);
+};
+
+const phoneFieldCloseAllLists = () => {
+	document.querySelectorAll('.phone-field__list').forEach((l) => {
+		if (l.hasAttribute('hidden')) return;
+		l.setAttribute('hidden', '');
+		const p = l.closest('.phone-field');
+		const b = p?.querySelector?.('.phone-field__btn');
+		b?.setAttribute('aria-expanded', 'false');
+		const i = p?.querySelector('input[type="tel"]');
+		if (i?._phone) i._phone.open = false;
+	});
+};
+
+const bindGlobalPhoneFieldUi = (() => {
+	let done;
+	return () => {
+		if (done) return;
+		done = true;
+		document.addEventListener(
+			'click',
+			(e) => {
+				if (e.target && typeof e.target.closest === 'function' && e.target.closest('.phone-field__dd')) return;
+				phoneFieldCloseAllLists();
+			},
+			true
+		);
+		document.addEventListener('keydown', (e) => {
+			if (e.key !== 'Escape') return;
+			const open = document.querySelector('.phone-field__list:not([hidden])');
+			if (!open) return;
+			e.preventDefault();
+			const p = open.closest('.phone-field');
+			const b = p?.querySelector?.('.phone-field__btn');
+			open.setAttribute('hidden', '');
+			b?.setAttribute('aria-expanded', 'false');
+			const i = p?.querySelector('input[type="tel"]');
+			if (i?._phone) i._phone.open = false;
+			b?.focus();
+		});
 	};
-	const DEFAULT_MASK = { mask: '+{48} 000 000 000', placeholder: '+48 ___ ___ ___' };
+})();
 
-	const getLang = () => {
-		const span = document.querySelector('.lang-current span');
-		if (span) return span.textContent.trim().toLowerCase();
-		return (document.documentElement.lang || 'pl').split('-')[0].toLowerCase();
-	};
+const buildPhoneMask = (input) => {
+	if (!input || input.hasAttribute('data-phone-init')) return;
+	if (input.classList.contains('phone-field__input')) return;
 
-	const applyMaskToAll = () => {
-		const lang = getLang();
-		// Always use Polish mask
-		const cfg = PHONE_MASKS['pl'] || DEFAULT_MASK;
+	const parentNode = input.parentNode;
+	if (!parentNode) return;
 
-		document.querySelectorAll('input[type="tel"]').forEach(input => {
-			if (input._imask) {
-				input._imask.destroy();
-				delete input._imask;
+	const orig = (input.getAttribute('class') || '').split(/\s+/).filter(Boolean);
+	const origClassStr = input.getAttribute('class') || '';
+	const isDark = orig.some(
+		(c) => c === 'text-white' || c.startsWith('text-white/') || c.startsWith('bg-white/10')
+	);
+
+	const wrapSet = new Set(['phone-field', 'w-full', 'min-w-0', 'flex', 'items-stretch']);
+	if (isDark) {
+		wrapSet.add('phone-field--dark');
+	} else {
+		/* подсветим поле, если в разметке не задан bg-* (наслед. от base у tel отключили) */
+		const willHaveBg = orig.some((c) => c.startsWith('bg-'));
+		if (!willHaveBg) wrapSet.add('phone-field--has-bg');
+	}
+
+	const inpSet = new Set([
+		'phone-field__input',
+		'min-w-0',
+		'flex-1',
+		'h-full',
+		'self-stretch',
+		'pr-3',
+		'md:pr-4',
+		'xl:pr-5',
+		'py-0',
+		'border-0',
+		'shadow-none',
+		'ring-0',
+	]);
+
+	const hasOtherHeight = orig.some(
+		(x) => /^(h-\d|h-\[)/.test(x) || /^(md|lg|xl):h-/.test(x) || /^(md|lg|xl):h-\[/.test(x)
+	);
+	for (const c of orig) {
+		if (c === 'js-mask-phone' || c === 'w-full' || c === 'w-auto' || c === 'max-w-full') continue;
+		if (c.startsWith('focus:') || c === 'focus:placeholder-transparent' || c.startsWith('ring-offset')) continue;
+		if (c === 'px-6' || c === 'px-8' || c === 'px-4' || c.startsWith('px-[')) continue;
+		if (c === 'h-full' && hasOtherHeight) continue;
+
+		if (isWrapperSizeOrRadius(c) || c.startsWith('bg-') || c.startsWith('rounded')) {
+			if (c === 'h-full') {
+				/* h-full на ряду даёт 0px высоты, если у родителя нет height — оставим явный min-h */
+				wrapSet.add('min-h-14');
+				wrapSet.add('md:min-h-16');
+			} else if (c.startsWith('bg-') && !isDark) {
+				/* исходный bg тянем на ряд, класс-утилиту has-bg снимаем, чтобы не дублировать lightbg */
+				wrapSet.add(c);
+				wrapSet.delete('phone-field--has-bg');
+			} else {
+				wrapSet.add(c);
 			}
-			input._imask = IMask(input, {
-				mask: cfg.mask,
-				lazy: false,
-				placeholderChar: '_',
-			});
+		} else {
+			if (!c.startsWith('ring-') && !c.startsWith('hover:') && !c.startsWith('active:')) {
+				inpSet.add(c);
+			}
+		}
+	}
+
+	const hasH = [...wrapSet].some(
+		(c) =>
+			/^h-/.test(c) ||
+			c.startsWith('h-[') ||
+			c.startsWith('min-h-') ||
+			c.startsWith('md:h-') ||
+			c.startsWith('md:min-h-') ||
+			c.startsWith('lg:h-') ||
+			c.startsWith('xl:h-') ||
+			c === 'h-auto'
+	);
+	if (!hasH) {
+		wrapSet.add('h-14');
+		wrapSet.add('md:h-16');
+	}
+
+	const ccId = getStoredPhoneCc();
+	const cfg = PHONE_COUNTRIES[ccId] || PHONE_COUNTRIES.pl;
+
+	const wrap = document.createElement('div');
+	wrap.className = [...wrapSet].join(' ');
+
+	let dd;
+	let btn;
+	let list;
+	try {
+		dd = document.createElement('div');
+		dd.className = 'phone-field__dd relative h-full self-stretch shrink-0';
+		dd.setAttribute('data-phone-dd', '');
+
+		btn = document.createElement('button');
+		btn.type = 'button';
+		btn.className = 'phone-field__btn';
+		btn.setAttribute('aria-haspopup', 'listbox');
+		btn.setAttribute('aria-expanded', 'false');
+		btn.setAttribute('aria-label', 'Код страны / Country');
+		btn.innerHTML = phoneBtnInnerHtml(ccId);
+
+		list = document.createElement('ul');
+		list.className = 'phone-field__list';
+		list.setAttribute('role', 'listbox');
+		list.setAttribute('hidden', '');
+		list.tabIndex = -1;
+
+		PHONE_CC_ORDER.forEach((id) => {
+			const li = document.createElement('li');
+			li.setAttribute('role', 'none');
+			const ob = document.createElement('button');
+			ob.type = 'button';
+			ob.className = 'phone-field__opt';
+			ob.setAttribute('role', 'option');
+			ob.setAttribute('data-phone-cc', id);
+			ob.setAttribute('aria-selected', id === cfg.id ? 'true' : 'false');
+			ob.innerHTML = phoneOptionInnerHtml(id);
+			li.appendChild(ob);
+			list.appendChild(li);
+		});
+
+		dd.appendChild(btn);
+		dd.appendChild(list);
+
+		parentNode.insertBefore(wrap, input);
+		wrap.appendChild(dd);
+		wrap.appendChild(input);
+
+		input.setAttribute('autocomplete', 'tel');
+		input.setAttribute('inputmode', 'tel');
+		input.setAttribute('placeholder', phoneMaskToTemplate(phoneGetLocalMask(cfg)));
+		input.className = [...inpSet].join(' ');
+		input.style.paddingLeft = '10px';
+		const initialDigits = phoneExtractLocalDigits(input.value, cfg);
+		input.setAttribute('data-phone-init', '1');
+		input._phone = { cfg, btn, list, wrap, digits: initialDigits };
+		phoneRender(input, false);
+	} catch (e) {
+		/* убираем обёртку, если макет/IMask сломались */
+		if (wrap.parentNode) {
+			const p = parentNode;
+			p.insertBefore(input, wrap);
+			wrap.remove();
+		}
+		input.className = origClassStr;
+		/* иначе MutationObserver будет вызывать buildPhoneMask снова и снова */
+		input.setAttribute('data-phone-init', '1');
+		// eslint-disable-next-line no-console
+		if (typeof console !== 'undefined' && console.error) console.error('stashevsky phone-field', e);
+		return;
+	}
+
+	const setCountry = (id) => {
+		const next = PHONE_COUNTRIES[id] || PHONE_COUNTRIES.pl;
+		setStoredPhoneCc(next.id);
+		input.setAttribute('placeholder', phoneMaskToTemplate(phoneGetLocalMask(next)));
+		input._phone.cfg = next;
+		input._phone.digits = input._phone.digits.slice(0, getPhoneMaskMeta(phoneGetLocalMask(next)).maxDigits);
+		phoneRender(input, document.activeElement === input);
+		btn.innerHTML = phoneBtnInnerHtml(next.id);
+		list.querySelectorAll('[data-phone-cc]').forEach((el) => {
+			el.setAttribute('aria-selected', el.getAttribute('data-phone-cc') === next.id ? 'true' : 'false');
 		});
 	};
 
-	applyMaskToAll();
+	const closeList = () => {
+		list.setAttribute('hidden', '');
+		btn.setAttribute('aria-expanded', 'false');
+		if (input._phone) input._phone.open = false;
+	};
 
-	// Re-apply when language is switched
-	document.querySelectorAll('.lang a').forEach(el => {
-		el.addEventListener('click', () => setTimeout(applyMaskToAll, 0));
+	const openList = () => {
+		phoneFieldCloseAllLists();
+		list.removeAttribute('hidden');
+		btn.setAttribute('aria-expanded', 'true');
+		if (input._phone) input._phone.open = true;
+	};
+
+	btn.addEventListener('click', (e) => {
+		e.stopPropagation();
+		if (list.hasAttribute('hidden')) openList();
+		else closeList();
+	});
+	input.addEventListener('beforeinput', (e) => {
+		if (!e.data || e.inputType !== 'insertText') return;
+		if (/\D/.test(e.data)) e.preventDefault();
+	});
+	input.addEventListener('focus', () => {
+		phoneRender(input, true);
+		phoneMoveCursor(input, input._phone.cfg, input._phone.digits.length);
+	});
+	input.addEventListener('click', () => {
+		phoneMoveCursor(input, input._phone.cfg, input._phone.digits.length);
+	});
+	input.addEventListener('input', () => {
+		input._phone.digits = phoneExtractLocalDigits(input.value, input._phone.cfg);
+		phoneRender(input, true);
+		phoneMoveCursor(input, input._phone.cfg, input._phone.digits.length);
+	});
+	input.addEventListener('blur', () => {
+		phoneRender(input, input._phone.digits.length > 0);
+	});
+	input.form?.addEventListener('reset', () => {
+		setTimeout(() => {
+			if (!input._phone) return;
+			input._phone.digits = '';
+			phoneRender(input, false);
+		}, 0);
+	});
+	input.form?.addEventListener('submit', () => {
+		if (!input._phone) return;
+		input.value = phoneFormatByMask(input._phone.cfg.mask, input._phone.digits, false);
+		setTimeout(() => {
+			if (!input._phone) return;
+			phoneRender(input, false);
+		}, 0);
+	});
+	list.addEventListener('click', (e) => {
+		const t = e.target && e.target.closest && e.target.closest('[data-phone-cc]');
+		if (!t) return;
+		const id = t.getAttribute('data-phone-cc');
+		if (id) {
+			setCountry(id);
+			closeList();
+			input.focus();
+		}
 	});
 };
+
+let stashevskyPhoneFieldsBooted;
+const initPhoneFields = () => {
+	if (stashevskyPhoneFieldsBooted) return;
+	stashevskyPhoneFieldsBooted = true;
+	bindGlobalPhoneFieldUi();
+	const run = () => {
+		document.querySelectorAll('input[type="tel"]:not([data-phone-init])').forEach((el) => {
+			buildPhoneMask(el);
+		});
+	};
+	run();
+	let t;
+	const mo = new MutationObserver(() => {
+		clearTimeout(t);
+		t = setTimeout(run, 30);
+	});
+	if (document.body) {
+		mo.observe(document.body, { childList: true, subtree: true });
+	} else {
+		document.addEventListener('DOMContentLoaded', () => {
+			if (document.body) mo.observe(document.body, { childList: true, subtree: true });
+		}, { once: true });
+	}
+};
+
+if (document.readyState === 'loading') {
+	document.addEventListener('DOMContentLoaded', () => {
+		try {
+			initPhoneFields();
+		} catch (e) {
+			// eslint-disable-next-line no-console
+			if (typeof console !== 'undefined' && console.error) console.error('stashevsky initPhoneFields', e);
+		}
+	}, { once: true });
+} else {
+	try {
+		initPhoneFields();
+	} catch (e) {
+		// eslint-disable-next-line no-console
+		if (typeof console !== 'undefined' && console.error) console.error('stashevsky initPhoneFields', e);
+	}
+}
 
 // FAQ Accordion Logic
 const initFAQ = () => {
@@ -706,16 +1143,17 @@ const initReviews = () => {
 	if (sliderElem) {
 		const reviewsSplide = new Splide(sliderElem, {
 			type: 'slide',
-			perPage: 3.2,
+			rewind: true,
+			perPage: 3,
 			perMove: 1,
 			arrows: false,
 			pagination: false,
 			gap: '12px',
-			padding: { right: '30px' },
+			padding: { right: '6%' },
 			breakpoints: {
 				1366: { perPage: 3, gap: '20px' },
 				1024: { perPage: 2, gap: '16px' },
-				767: { perPage: 1 },
+				767: { perPage: 1, padding: { right: '1.5rem' } },
 			},
 		}).mount();
 

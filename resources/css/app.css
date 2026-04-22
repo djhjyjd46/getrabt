@@ -87,10 +87,35 @@
     }
 
     input[type="text"],
-    input[type="tel"],
+    input[type="tel"]:not(.phone-field__input),
     textarea {
         @apply w-full h-14 md:h-16 px-6 bg-lightbg border-none outline-none focus:ring-1 focus:ring-red text-base;
     }
+
+    .phone-field__input,
+    .phone-field input.phone-field__input {
+        @apply w-auto min-w-0 flex-1 basis-0 h-full self-stretch rounded-none bg-transparent pl-1.5 pr-4 md:pr-5
+            text-[var(--black)] text-base tabular-nums
+            outline-none border-0 focus:ring-0 focus:ring-offset-0 shadow-none;
+    padding-left: 10px !important;
+    text-indent: 0;
+    }
+
+.phone-field__input::placeholder,
+.phone-field input.phone-field__input::placeholder {
+    color: color-mix(in srgb, var(--color-black) 38%, transparent);
+    opacity: 1;
+}
+
+    .phone-field--dark .phone-field__input,
+    .phone-field--dark input.phone-field__input {
+        @apply text-white;
+    }
+
+.phone-field--dark .phone-field__input::placeholder,
+.phone-field--dark input.phone-field__input::placeholder {
+    color: color-mix(in srgb, var(--color-white) 52%, transparent);
+}
 
     /* Custom Checkbox & Radio Styles */
     input[type="checkbox"],
@@ -524,6 +549,84 @@
     }
 }
 
+/* Phone field: country + masked input (modals + forms) */
+.phone-field {
+    @apply w-full flex min-w-0 min-h-[3.5rem] items-stretch focus-within:ring-1 focus-within:ring-red md:min-h-16;
+}
+
+.phone-field--has-bg {
+    @apply bg-lightbg;
+}
+
+.phone-field--dark.phone-field--has-bg,
+.phone-field--dark {
+    @apply bg-white/10;
+}
+
+.phone-field__btn {
+    @apply flex h-full min-w-[4.5rem] shrink-0 items-center justify-center gap-1.5 border-0
+        bg-transparent px-2 text-left text-sm text-[var(--black)] font-medium tabular-nums outline-none
+        transition-colors cursor-pointer
+        sm:min-w-[5.5rem] sm:gap-2 sm:px-2.5 sm:text-base;
+    border-right: 1px solid color-mix(in srgb, var(--color-black) 8%, transparent);
+}
+
+.phone-field__flag {
+    @apply block shrink-0 overflow-hidden rounded-[2px] shadow-sm ring-1 ring-black/10;
+    width: 20px;
+    height: 14px;
+    flex: 0 0 20px;
+}
+
+.phone-field__dial {
+    @apply whitespace-nowrap;
+}
+
+.phone-field--dark .phone-field__btn {
+    border-right-color: color-mix(in srgb, var(--color-white) 20%, transparent);
+    @apply text-white;
+}
+
+.phone-field__chev {
+    @apply w-0 h-0 opacity-50 border-t-[3px] border-b-0 border-x-[3px] border-t-current border-x-transparent;
+}
+
+.phone-field__list {
+    @apply absolute left-0 top-full z-[3000] mt-0.5 min-w-[11.5rem] list-none
+        max-h-60 overflow-y-auto overflow-x-hidden p-0 m-0
+        border border-gray-200 bg-white py-1 shadow-lg;
+    border-radius: 0.5rem;
+}
+
+.phone-field--dark .phone-field__list {
+    @apply border-white/20 bg-darkblue;
+}
+
+.phone-field__opt {
+    @apply flex w-full min-w-0 items-center justify-start gap-2.5 border-0 bg-transparent py-2.5 pl-3 pr-3
+        text-left text-sm text-[var(--black)] font-medium tabular-nums transition-colors
+        sm:text-base cursor-pointer;
+}
+
+.phone-field__opt-dial {
+    @apply min-w-0 text-sm font-medium sm:text-base;
+}
+
+.phone-field--dark .phone-field__opt {
+    @apply text-white;
+}
+
+.phone-field__opt:hover,
+.phone-field__opt[aria-selected="true"] {
+    @apply bg-lightbg;
+}
+
+.phone-field--dark .phone-field__opt:hover,
+.phone-field--dark .phone-field__opt[aria-selected="true"] {
+    @apply bg-white/10;
+}
+
+
 /* FAQ Section */
 .faq-item {
     @apply bg-[var(--blue)] rounded md:max-md:rounded-sm transition-colors duration-300;
@@ -704,9 +807,9 @@
         @apply left-[60px];
     }
     @media (min-width: 1920px) {
-        @apply left-[140px] w-[200px] ;
+        @apply left-[108px] w-[255px] ;
         span {
-            @apply max-w-[310px];
+            @apply max-w-[190px];
         }
     }
 }
