@@ -1,0 +1,90 @@
+{
+  "key": "group_stashevsky_faq",
+  "title": "FAQ Section",
+  "fields": [
+    {
+      "key": "field_stashevsky_faq_title",
+      "label": "FAQ Title",
+      "name": "faq_title",
+      "type": "textarea",
+      "default_value": "Остались вопросы? Ответы здесь"
+    },
+    {
+      "key": "field_stashevsky_faq_list",
+      "label": "FAQ List",
+      "name": "faq_list",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Add Question",
+      "required": 0,
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_faq_question",
+          "label": "Question",
+          "name": "question",
+          "type": "text",
+          "required": 0
+        },
+        {
+          "key": "field_stashevsky_faq_answer",
+          "label": "Answer",
+          "name": "answer",
+          "type": "wysiwyg",
+          "required": 0,
+          "toolbar": "basic",
+          "media_upload": 0
+        }
+      ]
+    },
+    {
+      "key": "field_stashevsky_faq_download_text",
+      "label": "Download Button Text",
+      "name": "faq_download_text",
+      "type": "text",
+      "required": 0,
+      "default_value": "Скачать прайс-лист"
+    },
+    {
+      "key": "field_stashevsky_faq_download_file",
+      "label": "Download File",
+      "name": "faq_download_file",
+      "type": "file",
+      "required": 0,
+      "return_format": "array",
+      "library": "all"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ],
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "service"
+      }
+    ],
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "services-settings"
+      }
+    ]
+  ],
+  "menu_order": 5,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Dynamic content for the FAQ section",
+  "show_in_rest": 0,
+  "modified": 1712147800
+}

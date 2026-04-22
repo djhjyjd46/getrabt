@@ -1,0 +1,86 @@
+{
+  "key": "group_stashevsky_front_page_certificates",
+  "title": "Front Page Certificates",
+  "fields": [
+    {
+      "key": "field_stashevsky_certs_label",
+      "label": "Section Label",
+      "name": "certificates_label",
+      "type": "text",
+      "default_value": "[ сертификаты ]"
+    },
+    {
+      "key": "field_stashevsky_certs_title",
+      "label": "Section Title",
+      "name": "certificates_title",
+      "type": "text",
+      "default_value": "90% повторных обращений — автосервис с репутацией, а не обещаниями"
+    },
+    {
+      "key": "field_stashevsky_certs_list",
+      "label": "Certificates List",
+      "name": "certificates_list",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Certificate",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_cert_number",
+          "label": "Number (e.g. 01)",
+          "name": "number",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_cert_type",
+          "label": "Type (Сертификат / Награда)",
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_cert_id",
+          "label": "Number ID (e.g. №24PS947578393)",
+          "name": "number_id",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_cert_file_info",
+          "label": "File Info (e.g. .PDF 2KB)",
+          "name": "file_info",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_cert_logo",
+          "label": "Logo",
+          "name": "logo",
+          "type": "image",
+          "return_format": "url"
+        },
+        {
+          "key": "field_stashevsky_cert_file",
+          "label": "File (for download)",
+          "name": "file",
+          "type": "file",
+          "return_format": "url"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Dynamic content for the Certificates section",
+  "show_in_rest": 0
+}

@@ -1,0 +1,89 @@
+{
+  "key": "group_service_page_options",
+  "title": "Опции страницы услуг",
+  "fields": [
+    {
+      "key": "field_reason_title",
+      "label": "Заголовок слайдера причин",
+      "name": "reason_title",
+      "type": "text",
+      "instructions": "Будет использоваться как фолбек, если не задано иначе.",
+      "required": 0,
+      "default_value": "Почему диагностика сегодня, экономит деньги завтра"
+    },
+    {
+      "key": "field_reason_slider",
+      "label": "Слайдер причин",
+      "name": "reason_slider",
+      "type": "repeater",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "layout": "block",
+      "button_label": "Добавить причину",
+      "sub_fields": [
+        {
+          "key": "field_slide_number",
+          "label": "Номер/Подзаголовок",
+          "name": "slide_number",
+          "type": "text",
+          "required": 0
+        },
+        {
+          "key": "field_slide_title",
+          "label": "Заголовок слайда",
+          "name": "slide_title",
+          "type": "text",
+          "required": 0
+        },
+        {
+          "key": "field_slide_text",
+          "label": "Текст слайда",
+          "name": "slide_text",
+          "type": "textarea",
+          "required": 0
+        },
+        {
+          "key": "field_slide_image_desktop",
+          "label": "Изображение (Десктоп)",
+          "name": "slide_image_desktop",
+          "type": "image",
+          "required": 0,
+          "return_format": "array",
+          "preview_size": "medium"
+        },
+        {
+          "key": "field_slide_image_mobile",
+          "label": "Изображение (Мобайл)",
+          "name": "slide_image_mobile",
+          "type": "image",
+          "required": 0,
+          "return_format": "array",
+          "preview_size": "medium"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "services-settings"
+      }
+    ]
+  ],
+  "menu_order": 1,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "modified": 1712146800
+}

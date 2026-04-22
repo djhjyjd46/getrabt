@@ -1,0 +1,75 @@
+{
+  "key": "group_stashevsky_about_page_cta",
+  "title": "About - Diagnostic CTA",
+  "fields": [
+    {
+      "key": "field_stashevsky_about_cta_title",
+      "label": "Heading",
+      "name": "cta_title",
+      "type": "text",
+      "default_value": "Начните ремонт с точной диагностики"
+    },
+    {
+      "key": "field_stashevsky_about_cta_subtitle",
+      "label": "Description",
+      "name": "cta_subtitle",
+      "type": "textarea",
+      "default_value": "Компьютерная диагностика автомобиля за 30 минут. Выявим проблемы и сэкономим вам тысячи на ремонте",
+      "rows": 3
+    },
+    {
+      "key": "field_stashevsky_about_cta_btn_text",
+      "label": "Button Text",
+      "name": "cta_btn_text",
+      "type": "text",
+      "default_value": "Записаться на бесплатную диагностику"
+    },
+    {
+      "key": "field_stashevsky_about_cta_image",
+      "label": "Section Image",
+      "name": "cta_image",
+      "type": "image",
+      "return_format": "array",
+      "preview_size": "medium"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "templates/template-about.php"
+      }
+    ],
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "templates/template-blog.php"
+      }
+    ],
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "default"
+      }
+    ],
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "post"
+      }
+    ],
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "about-cta-settings"
+      }
+    ]
+  ],
+  "menu_order": 20,
+  "active": true
+}

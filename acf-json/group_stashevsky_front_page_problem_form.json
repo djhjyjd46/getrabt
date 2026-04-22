@@ -1,0 +1,82 @@
+{
+  "key": "group_stashevsky_front_page_problem_form",
+  "title": "Front Page Problem Form",
+  "fields": [
+    {
+      "key": "field_stashevsky_pf_title",
+      "label": "Title",
+      "name": "problem_form_title",
+      "type": "text",
+      "default_value": "Есть ощущение, что с машиной что-то не так?"
+    },
+    {
+      "key": "field_stashevsky_pf_subtitle",
+      "label": "Subtitle",
+      "name": "problem_form_subtitle",
+      "type": "text",
+      "default_value": "Проверим автомобиль, объясним причину проблемы и подскажем оптимальный вариант решения"
+    },
+    {
+      "key": "field_stashevsky_pf_note",
+      "label": "Note",
+      "name": "problem_form_note",
+      "type": "text",
+      "default_value": "Диагностика бесплатная, даже если вы решите ничего не делать"
+    },
+    {
+      "key": "field_stashevsky_pf_bullets",
+      "label": "Bullets",
+      "name": "problem_form_bullets",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Bullet",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_pf_bullet_text",
+          "label": "Text",
+          "name": "text",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "field_stashevsky_pf_btn_text",
+      "label": "Button Text",
+      "name": "problem_form_button_text",
+      "type": "text",
+      "default_value": "Записаться, чтобы посмотреть"
+    },
+    {
+      "key": "field_stashevsky_pf_upload_text",
+      "label": "Upload Text",
+      "name": "problem_form_upload_text",
+      "type": "text",
+      "default_value": "Загрузить фото или видео"
+    },
+    {
+      "key": "field_stashevsky_pf_upload_hint",
+      "label": "Upload Hint",
+      "name": "problem_form_upload_hint",
+      "type": "text",
+      "default_value": "Если есть фото, видео или ошибка на приборной панели — приложите, это ускорит оценку"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 10,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Dynamic content for the Problem Form section",
+  "show_in_rest": 0
+}

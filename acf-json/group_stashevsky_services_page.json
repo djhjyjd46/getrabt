@@ -1,0 +1,51 @@
+{
+  "key": "group_stashevsky_services_page",
+  "title": "Services Page",
+  "fields": [
+    {
+      "key": "field_stashevsky_services_heading",
+      "label": "Section Heading",
+      "name": "services_heading",
+      "type": "text",
+      "instructions": "Заголовок секции со списком услуг.",
+      "required": 0,
+      "default_value": "Все услуги"
+    },
+    {
+      "key": "field_stashevsky_services_filter_all",
+      "label": "Filter «All» Label",
+      "name": "services_filter_all",
+      "type": "text",
+      "instructions": "Текст кнопки «Все услуги» в фильтре категорий.",
+      "required": 0,
+      "default_value": "Все услуги"
+    },
+    {
+      "key": "field_stashevsky_services_row_link",
+      "label": "Row Link Label",
+      "name": "services_row_link",
+      "type": "text",
+      "instructions": "Текст ссылки «Подробнее» в каждой строке услуги.",
+      "required": 0,
+      "default_value": "Подробнее"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "templates/template-services.php"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Fields for the Services list template",
+  "show_in_rest": 0
+}

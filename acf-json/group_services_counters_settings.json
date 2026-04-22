@@ -1,0 +1,80 @@
+{
+  "key": "group_services_counters_settings",
+  "title": "Счетчики (Услуги)",
+  "fields": [
+    {
+      "key": "field_counters_label",
+      "label": "Метка",
+      "name": "counters_label",
+      "type": "text",
+      "default_value": "преимущества"
+    },
+    {
+      "key": "field_counters_heading",
+      "label": "Заголовок",
+      "name": "counters_heading",
+      "type": "text",
+      "default_value": "1000+ сложных случаев решены без повторных ремонтов"
+    },
+    {
+      "key": "field_counters_duration",
+      "label": "Длительность анимации (сек)",
+      "name": "counters_duration",
+      "type": "number",
+      "default_value": 2
+    },
+    {
+      "key": "field_counters_list",
+      "label": "Список счетчиков",
+      "name": "counters_list",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Добавить счетчик",
+      "sub_fields": [
+        {
+          "key": "field_counter_start_value",
+          "label": "Начальное значение",
+          "name": "start_value",
+          "type": "text",
+          "default_value": "0"
+        },
+        {
+          "key": "field_counter_end_value",
+          "label": "Конечное значение",
+          "name": "end_value",
+          "type": "text",
+          "default_value": "100"
+        },
+        {
+          "key": "field_counter_label",
+          "label": "Заголовок",
+          "name": "label",
+          "type": "text"
+        },
+        {
+          "key": "field_counter_description",
+          "label": "Описание",
+          "name": "description",
+          "type": "textarea"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "services-settings"
+      }
+    ]
+  ],
+  "menu_order": 4,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "modified": 1712147600
+}

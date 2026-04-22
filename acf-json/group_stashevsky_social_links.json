@@ -1,0 +1,50 @@
+{
+    "key": "group_stashevsky_social_links",
+    "title": "Social Networks",
+    "fields": [
+        {
+            "key": "field_stashevsky_social_links",
+            "label": "Social links",
+            "name": "social_links",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Link",
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_social_icon",
+                    "label": "Icon",
+                    "name": "icon",
+                    "type": "image",
+                    "instructions": "Upload SVG or other icon image",
+                    "return_format": "url",
+                    "preview_size": "thumbnail",
+                    "library": "all"
+                },
+                {
+                    "key": "field_stashevsky_social_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "url"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "stashevsky-theme-options"
+            }
+        ]
+    ],
+    "menu_order": 2,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Social media links for header and footer",
+    "show_in_rest": 0
+}

@@ -1,0 +1,316 @@
+{
+  "_README": "Схема всех ACF-полей сайта Remzone. Поля с '_SKIP_IMAGE' и '_SKIP_NUMBER' не заполнять из текста — это изображения или числовые настройки. Заполнять только текстовые поля. Язык: подставляй текст на нужном языке.",
+
+  "common": {
+    "_comment": "Глобальные поля → update_field($key, $val, 'option'). Общие для header/footer/модалок/форм.",
+    "opt_services_title": "← Заголовок блока услуг в футере (напр. 'Услуги')",
+    "opt_all_services_text": "← Текст ссылки 'Все услуги' в футере",
+    "opt_menu_title": "← Заголовок меню в футере (напр. 'Меню')",
+    "footer_copyright_text": "← Текст копирайта в футере",
+    "footer_privacy_link_text": "← Текст ссылки на политику конфиденциальности",
+    "callback_modal_title": "← Заголовок модального окна обратного звонка",
+    "callback_modal_subtitle": "← Подзаголовок модального окна",
+    "consent_text": "← Текст согласия с политикой (напр. 'Я соглашаюсь с')",
+    "privacy_link_text": "← Текст ссылки политики внутри формы",
+    "form_name_placeholder": "← Плейсхолдер поля Имя",
+    "form_phone_placeholder": "← Плейсхолдер поля Телефон",
+    "form_message_placeholder": "← Плейсхолдер поля Сообщение",
+    "form_comment_placeholder": "← Плейсхолдер поля Комментарий",
+    "breadcrumbs_title": "← Текст 'Главная' в хлебных крошках",
+
+    "trust_steps_title": "← Заголовок секции Trust Steps (напр. '5000+ автовладельцев доверили нам...')",
+    "trust_steps": [
+      {"title": "← Число/факт (напр. '6 дней в неделю')", "desc": "← Пояснение"},
+      {"title": "← Число/факт", "desc": "← Пояснение"},
+      {"title": "← Число/факт", "desc": "← Пояснение"},
+      {"title": "← Число/факт", "desc": "← Пояснение"},
+      {"title": "← Число/факт", "desc": "← Пояснение"},
+      {"title": "← Число/факт", "desc": "← Пояснение"}
+    ],
+
+    "hero_h1": "← Фоллбэк H1 для страниц услуг (если не задан локально)",
+    "hero_desc": "← Фоллбэк описания hero для страниц услуг",
+    "hero_btn_text": "← Фоллбэк текста кнопки hero",
+
+    "service_diag_title": "← Заголовок CTA-секции диагностики на страницах услуг",
+    "service_diag_subtitle": "← Подзаголовок CTA-секции диагностики",
+    "service_diag_btn_text": "← Текст кнопки CTA диагностики",
+
+    "diagnostic_cta_title": "← Заголовок CTA диагностики (about-cta-settings)",
+    "diagnostic_cta_subtitle": "← Подзаголовок CTA диагностики",
+    "diagnostic_cta_button_text": "← Текст кнопки",
+    "cta_title": "← Альт. CTA заголовок",
+    "cta_subtitle": "← Альт. CTA подзаголовок",
+    "cta_btn_text": "← Альт. CTA кнопка",
+
+    "faq_title": "← Фоллбэк заголовка FAQ (если не задан на странице)",
+    "faq_list": [
+      {"question": "← Вопрос 1", "answer": "← Ответ 1"},
+      {"question": "← Вопрос 2", "answer": "← Ответ 2"}
+    ],
+
+    "reason_title": "← Фоллбэк заголовка секции 'Почему' на услугах",
+    "reason_slider": [
+      {
+        "slide_number": "← Причина 1",
+        "slide_title": "← Заголовок причины",
+        "slide_text": "← Текст причины",
+        "_SKIP_IMAGE": "slide_image_desktop, slide_image_mobile — не заполнять"
+      }
+    ]
+  },
+
+  "pages": {
+    "front_page": {
+      "_comment": "Главная страница. update_field($key, $val, $front_page_id)",
+      "hero_heading": "← Главный заголовок H1 (напр. '5000+ автомобилей обслужены...')",
+      "hero_description": "← Дескриптор под H1",
+      "hero_primary_label": "← Текст главной CTA кнопки (напр. 'Записаться на бесплатную диагностику')",
+      "hero_primary_note": "← Микротекст под кнопкой (напр. '(бесплатно)')",
+      "hero_secondary_label": "← Текст второй кнопки (напр. 'Оставить заявку')",
+      "hero_about_label": "← Текст ссылки 'О компании'",
+      "hero_partner_note": "← Текст партнёрского блока",
+      "partner_heading": "← Заголовок партнёров (напр. 'официальный партнер')",
+
+      "adv_cards": [
+        {"card_title": "← Заголовок карточки преимущества 1", "card_text": "← Текст карточки 1"},
+        {"card_title": "← Заголовок карточки 2", "card_text": "← Текст 2"},
+        {"card_title": "← Заголовок карточки 3", "card_text": "← Текст 3"},
+        {"card_title": "← Заголовок карточки 4", "card_text": "← Текст 4"}
+      ],
+
+      "advantage_heading": "← Заголовок секции 'Что получают клиенты' / 'What you get'",
+      "cards": [
+        {
+          "title": "← Заголовок карточки (напр. 'Снизили расход топлива')",
+          "_SKIP_IMAGE": "image — не заполнять",
+          "items": [
+            {"text": "← Текст пункта (описание преимущества)"}
+          ]
+        }
+      ],
+
+      "quiz_subtitle": "← Надпись над заголовком квиза (label)",
+      "quiz_title": "← Заголовок квиза (напр. 'Разберём ситуацию с автомобилем за 2 минуты')",
+      "quiz_description": "← Описание квиза",
+      "quiz_benefits_text": "← Текст преимущества квиза",
+      "quiz_button_text": "← Текст кнопки старта квиза",
+      "quiz_next_button_text": "← Текст кнопки 'Далее'",
+      "quiz_prev_button_text": "← Текст кнопки 'Назад'",
+      "quiz_questions": [
+        {
+          "question_text": "← Вопрос 1 (напр. 'Что сейчас беспокоит в автомобиле?')",
+          "selection_type": "single",
+          "options": [
+            {"option_text": "← Вариант ответа 1", "is_default": false},
+            {"option_text": "← Вариант ответа 2", "is_default": false}
+          ]
+        },
+        {
+          "question_text": "← Вопрос 2",
+          "selection_type": "single",
+          "options": [
+            {"option_text": "← Вариант 1", "is_default": false}
+          ]
+        },
+        {
+          "question_text": "← Вопрос 3",
+          "selection_type": "single",
+          "options": [
+            {"option_text": "← Вариант 1", "is_default": false}
+          ]
+        }
+      ],
+      "final_title": "← Заголовок экрана перед формой квиза",
+      "final_description": "← Описание экрана перед формой",
+      "final_bullets": [
+        {"bullet_text": "← Пункт 1 (напр. 'уточним детали')"},
+        {"bullet_text": "← Пункт 2"},
+        {"bullet_text": "← Пункт 3"}
+      ],
+      "final_note": "← Микротекст под формой квиза",
+      "name_placeholder": "← Плейсхолдер 'Имя' в квизе",
+      "phone_placeholder": "← Плейсхолдер 'Телефон' в квизе",
+      "submit_btn_text": "← Текст кнопки отправки квиза",
+
+      "year_practic_heading": "← Заголовок секции 'Для кого' / 'WHO is this for'",
+      "year_practic_subtitle": "← Подзаголовок секции",
+      "year_practic_cards": [
+        {"title": "← Возражение клиента (напр. '«Машина сломалась...»')", "text": "← Ответ на возражение"},
+        {"title": "← Возражение 2", "text": "← Ответ 2"}
+      ],
+
+      "counters_label": "← Лейбл над счётчиками (напр. 'Почему мы')",
+      "counters_heading": "← Заголовок секции счётчиков",
+      "counters_list": [
+        {"start_value": 0, "end_value": "_NUMBER_", "label": "← Подпись (напр. 'автомобилей обслужено')", "description": "← Пояснение"},
+        {"start_value": 0, "end_value": "_NUMBER_", "label": "← Подпись", "description": "← Пояснение"}
+      ],
+
+      "big_slider_slides": [
+        {"slide_heading": "← Заголовок слайда (напр. 'Комфортная зона ожидания')", "slide_description": "← Описание слайда", "_SKIP_IMAGE": "slide_image"}
+      ],
+
+      "process_heading": "← Заголовок секции 'Как мы работаем' / 'How it works'",
+      "process_steps": [
+        {"step_title": "← Шаг 1 заголовок", "step_text": "← Шаг 1 описание", "_SKIP_IMAGE": "step_icon"},
+        {"step_title": "← Шаг 2 заголовок", "step_text": "← Шаг 2 описание", "_SKIP_IMAGE": "step_icon"},
+        {"step_title": "← Шаг 3 заголовок", "step_text": "← Шаг 3 описание", "_SKIP_IMAGE": "step_icon"},
+        {"step_title": "← Шаг 4 заголовок", "step_text": "← Шаг 4 описание", "_SKIP_IMAGE": "step_icon"},
+        {"step_title": "← Шаг 5 заголовок", "step_text": "← Шаг 5 описание", "_SKIP_IMAGE": "step_icon"}
+      ],
+
+      "diagnostic_title": "← Заголовок секции Promo/Diagnostic form (напр. 'Поможем по фото...')",
+      "diagnostic_subtitle": "← Подзаголовок секции",
+      "diagnostic_description": "← Описание",
+      "diagnostic_button_text": "← Текст кнопки (напр. 'Получить оценку по фото')",
+      "diagnostic_upload_text": "← Текст загрузки файла",
+      "diagnostic_upload_hint": "← Подсказка под загрузкой",
+
+      "reviews_title": "← Заголовок секции отзывов",
+
+      "faq_title": "← Заголовок FAQ на главной",
+      "faq_list": [
+        {"question": "← Вопрос 1", "answer": "← Ответ 1"},
+        {"question": "← Вопрос 2", "answer": "← Ответ 2"},
+        {"question": "← Вопрос 3", "answer": "← Ответ 3"},
+        {"question": "← Вопрос 4", "answer": "← Ответ 4"},
+        {"question": "← Вопрос 5", "answer": "← Ответ 5"},
+        {"question": "← Вопрос 6", "answer": "← Ответ 6"},
+        {"question": "← Вопрос 7", "answer": "← Ответ 7"},
+        {"question": "← Вопрос 8", "answer": "← Ответ 8"},
+        {"question": "← Вопрос 9", "answer": "← Ответ 9"}
+      ],
+
+      "problem_form_title": "← Заголовок контактной формы внизу (напр. 'Есть ощущение...')",
+      "problem_form_subtitle": "← Подзаголовок формы",
+      "problem_form_note": "← Микротекст под кнопкой",
+      "problem_form_bullets": [
+        {"text": "← Пункт 1 (напр. 'Диагностика бесплатная')"},
+        {"text": "← Пункт 2"},
+        {"text": "← Пункт 3"}
+      ],
+      "problem_form_button_text": "← Текст кнопки формы",
+      "problem_form_upload_text": "← Текст загрузки в форме",
+      "problem_form_upload_hint": "← Подсказка"
+    },
+
+    "about_page": {
+      "_comment": "Страница 'О нас'. В текстовых файлах этой страницы нет — ПРОПУСТИТЬ если нет данных",
+      "hero_h1": "← H1 страницы About",
+      "hero_desc": "← Описание hero",
+      "hero_btn_text": "← Кнопка hero",
+      "about_rating_value": "← Рейтинг (напр. '4.9')",
+      "about_rating_desc": "← Описание рейтинга",
+      "about_rating_btn_text": "← Кнопка рейтинга",
+      "about_stats_heading": "← Заголовок статистики",
+      "about_stats": [
+        {"stat_value": "← Число", "stat_description": "← Описание"}
+      ],
+      "about_year_practic_heading": "← Заголовок команды"
+    },
+
+    "services_page": {
+      "_comment": "Страница списка всех услуг",
+      "hero_h1": "← H1 страницы услуг",
+      "hero_desc": "← Описание hero",
+      "hero_btn_text": "← Кнопка",
+      "services_heading": "← Заголовок над списком услуг (напр. 'Все услуги')",
+      "services_filter_all": "← Текст фильтра 'Все' (напр. 'Все')",
+      "services_row_link": "← Текст ссылки 'Подробнее'"
+    },
+
+    "contact_page": {
+      "_comment": "Страница контактов",
+      "contact_title": "← Заголовок страницы контактов",
+      "contact_subtitle": "← Подзаголовок",
+      "contact_cta_title": "← Заголовок CTA формы",
+      "contact_cta_subtitle": "← Подзаголовок CTA",
+      "contact_cta_btn_text": "← Текст кнопки CTA"
+    },
+
+    "blog_page": {
+      "_comment": "Страница блога",
+      "blog_h1": "← H1 блога"
+    }
+  },
+
+  "services": {
+    "_comment": "Каждая услуга — отдельный пост типа 'service'. Ключ = русское название услуги (одинаковое во всех JSON). update_field($key, $val, $service_post_id)",
+
+    "Бесплатная диагностика": {
+      "hero_h1": "← H1 страницы (напр. 'Компьютерная диагностика авто')",
+      "hero_desc": "← USP подзаголовок (напр. 'Выявляем до 90% неисправностей...')",
+      "hero_btn_text": "← Текст кнопки",
+      "reason_title": "← Заголовок секции 'Почему диагностика сейчас экономит...'",
+      "reason_slider": [
+        {"slide_number": "← Причина 1", "slide_title": "← Заголовок", "slide_text": "← Описание"}
+      ],
+      "price_list_title": "← Заголовок прайса",
+      "price_list": [
+        {"item_title": "← Название услуги", "item_price": "← Цена"}
+      ],
+      "faq_title": "← Заголовок FAQ",
+      "faq_list": [
+        {"question": "← Вопрос", "answer": "← Ответ"}
+      ]
+    },
+
+    "Ремонт ходовой части": {
+      "hero_h1": "← H1",
+      "hero_desc": "← USP подзаголовок",
+      "hero_btn_text": "← Кнопка",
+      "reason_title": "← Заголовок 'Почему'",
+      "reason_slider": [
+        {"slide_number": "← №", "slide_title": "← Заголовок", "slide_text": "← Текст"}
+      ],
+      "price_list_title": "← Заголовок прайса",
+      "price_list": [
+        {"item_title": "← Название", "item_price": "← Цена"}
+      ],
+      "faq_title": "← Заголовок FAQ",
+      "faq_list": [
+        {"question": "← Вопрос", "answer": "← Ответ"}
+      ]
+    },
+
+    "_TEMPLATE_FOR_ALL_SERVICES": {
+      "_comment": "Все остальные услуги имеют ИДЕНТИЧНУЮ структуру. Полный список ключей (русские названия — НЕ МЕНЯТЬ):",
+      "_service_keys": [
+        "Бесплатная диагностика",
+        "Ремонт ходовой части",
+        "Ремонт и сервис дивигателя",
+        "Техническое обслуживание (замена масла, фильтров)",
+        "Ремонт тормозной системы",
+        "Шиномонтаж",
+        "Ремонт коробки передач",
+        "Ремонт электрики, генератора и стартера",
+        "Развал-схождение",
+        "Ремонт рулевого управления",
+        "Замена ГРМ (ремень, цепь, ролики)",
+        "Ремонт системы охлаждения",
+        "Ремонт турбин",
+        "Ремонт трансмиссии",
+        "Ремонт выхлопной системы",
+        "Ремонт топливной системы",
+        "Предпродажная диагностика авто",
+        "Обслуживание кондиционера",
+        "Ремонт и замена сцепления",
+        "Услуги эвакуатора",
+        "Детейлинг",
+        "Чип-тюнинг, AdBlue, DPF, EGR, EURO 2"
+      ],
+      "_each_service_fields": {
+        "hero_h1": "text — H1 страницы услуги",
+        "hero_desc": "text — USP подзаголовок под H1",
+        "hero_btn_text": "text — кнопка hero (напр. 'Записаться')",
+        "reason_title": "text — заголовок секции 'Почему не откладывать'",
+        "reason_slider": "repeater — причины [{slide_number, slide_title, slide_text}]",
+        "price_list_title": "text — заголовок прайса (напр. 'Стоимость ремонта ходовой')",
+        "price_list": "repeater — прайс [{item_title, item_price}]",
+        "faq_title": "text — заголовок FAQ",
+        "faq_list": "repeater — FAQ [{question, answer}]"
+      }
+    }
+  }
+}

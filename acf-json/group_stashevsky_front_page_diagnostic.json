@@ -1,0 +1,105 @@
+{
+  "key": "group_stashevsky_front_page_diagnostic",
+  "title": "Front Page Diagnostic",
+  "fields": [
+    {
+      "key": "field_stashevsky_diagnostic_title",
+      "label": "Title",
+      "name": "diagnostic_title",
+      "type": "text",
+      "default_value": "Разберёмся с проблемой по фото и бесплатно проверим авто"
+    },
+    {
+      "key": "field_stashevsky_diagnostic_subtitle",
+      "label": "Subtitle",
+      "name": "diagnostic_subtitle",
+      "type": "text",
+      "default_value": "Вы можете отправить фото или видео неисправности"
+    },
+    {
+      "key": "field_stashevsky_diagnostic_description",
+      "label": "Description",
+      "name": "diagnostic_description",
+      "type": "textarea",
+      "default_value": "Мы подскажем возможную причину, сориентируем по объёму работ и закрепим за вами бесплатную диагностику за 30 минут"
+    },
+    {
+      "key": "field_stashevsky_diagnostic_button_text",
+      "label": "Button Text",
+      "name": "diagnostic_button_text",
+      "type": "text",
+      "default_value": "Получить оценку по фото"
+    },
+    {
+      "key": "field_stashevsky_diagnostic_upload_text",
+      "label": "Upload Text",
+      "name": "diagnostic_upload_text",
+      "type": "text",
+      "default_value": "Загрузить фото или видео"
+    },
+    {
+      "key": "field_stashevsky_diagnostic_upload_hint",
+      "label": "Upload Hint",
+      "name": "diagnostic_upload_hint",
+      "type": "text",
+      "default_value": "Если есть фото, видео или ошибка на приборной панели — приложите, это ускорит оценку"
+    },
+    {
+      "key": "field_stashevsky_diagnostic_image",
+      "label": "Diagnostic Image",
+      "name": "diagnostic_image",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all"
+    },
+    {
+      "key": "field_stashevsky_diagnostic_tooltips",
+      "label": "Tooltips",
+      "name": "diagnostic_tooltips",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Tooltip",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_diagnostic_tooltip_text",
+          "label": "Text",
+          "name": "text",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_diagnostic_tooltip_x",
+          "label": "X Position (%)",
+          "name": "x",
+          "type": "text",
+          "default_value": "50%"
+        },
+        {
+          "key": "field_stashevsky_diagnostic_tooltip_y",
+          "label": "Y Position (%)",
+          "name": "y",
+          "type": "text",
+          "default_value": "50%"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Dynamic content for the Diagnostic section",
+  "show_in_rest": 0
+}

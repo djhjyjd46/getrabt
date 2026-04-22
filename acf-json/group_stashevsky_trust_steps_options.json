@@ -1,0 +1,54 @@
+{
+    "key": "group_stashevsky_trust_steps_options",
+    "title": "Trust Steps Settings",
+    "fields": [
+        {
+            "key": "field_stashevsky_trust_title",
+            "label": "Trust heading",
+            "name": "trust_steps_title",
+            "type": "textarea",
+            "default_value": "5000+ автовладельцев\nдоверили нам свой ремонт\nи возвращаются снова",
+            "new_lines": "br"
+        },
+        {
+            "key": "field_stashevsky_trust_steps",
+            "label": "Trust steps items",
+            "name": "trust_steps",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add step",
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_trust_step_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_stashevsky_trust_step_desc",
+                    "label": "Description",
+                    "name": "desc",
+                    "type": "text"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "stashevsky-theme-options"
+            }
+        ]
+    ],
+    "menu_order": 1,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Global trust steps settings",
+    "show_in_rest": 0
+}

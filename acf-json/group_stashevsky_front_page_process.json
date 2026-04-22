@@ -1,0 +1,72 @@
+{
+  "key": "group_stashevsky_front_page_process",
+  "title": "Front Page Process Steps",
+  "fields": [
+    {
+      "key": "field_stashevsky_process_heading",
+      "label": "Заголовок секции",
+      "name": "process_heading",
+      "type": "text",
+      "default_value": "5 шагов с прозрачным процессом и гарантией на результат",
+      "maxlength": 120,
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "instructions": "Заголовок над слайдером шагов"
+    },
+    {
+      "key": "field_stashevsky_process_steps",
+      "label": "Шаги процесса",
+      "name": "process_steps",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Добавить шаг",
+      "min": 1,
+      "max": 10,
+      "collapsed": "field_stashevsky_step_title",
+      "rows_per_page": 10,
+      "instructions": "Каждый шаг — один слайд. Порядок слайдов соответствует порядку строк.",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_step_title",
+          "label": "Заголовок шага",
+          "name": "step_title",
+          "type": "text",
+          "default_value": "",
+          "maxlength": 100,
+          "placeholder": "Вы оставляете заявку — мы отвечаем за 30 секунд",
+          "prepend": "",
+          "append": ""
+        },
+        {
+          "key": "field_stashevsky_step_text",
+          "label": "Описание шага",
+          "name": "step_text",
+          "type": "textarea",
+          "default_value": "",
+          "new_lines": "br",
+          "maxlength": 300,
+          "placeholder": "Сразу выходим на связь, уточняем ситуацию...",
+          "rows": 3
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 40,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Управление слайдером шагов сервисного процесса на главной странице"
+}

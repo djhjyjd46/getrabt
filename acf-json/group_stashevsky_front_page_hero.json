@@ -1,0 +1,227 @@
+{
+  "key": "group_stashevsky_front_page_hero",
+  "title": "Front Page Hero",
+  "fields": [
+    {
+      "key": "field_stashevsky_hero_bg_mobile",
+      "label": "Hero background mobile",
+      "name": "hero_bg_mobile",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all",
+      "mime_types": ""
+    },
+    {
+      "key": "field_stashevsky_hero_bg_tablet",
+      "label": "Hero background tablet",
+      "name": "hero_bg_tablet",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all",
+      "mime_types": ""
+    },
+    {
+      "key": "field_stashevsky_hero_bg_laptop",
+      "label": "Hero background laptop",
+      "name": "hero_bg_laptop",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all",
+      "mime_types": ""
+    },
+    {
+      "key": "field_stashevsky_hero_bg_desktop",
+      "label": "Hero background desktop",
+      "name": "hero_bg_desktop",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all",
+      "mime_types": ""
+    },
+    {
+      "key": "field_stashevsky_tab_hero_content",
+      "label": "Hero content",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_stashevsky_hero_heading",
+      "label": "Hero heading",
+      "name": "hero_heading",
+      "type": "text",
+      "default_value": "5000+ автомобилей обслужены там, где заботятся не только о машине, но и о клиенте",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_stashevsky_hero_description",
+      "label": "Hero description",
+      "name": "hero_description",
+      "type": "textarea",
+      "default_value": "Фото каждого этапа, согласование работ до начала, цена не меняется без вашего подтверждения, гарантия до 12 месяцев",
+      "new_lines": "br",
+      "maxlength": "",
+      "placeholder": ""
+    },
+    {
+      "key": "field_stashevsky_hero_primary_label",
+      "label": "Hero primary button label",
+      "name": "hero_primary_label",
+      "type": "text",
+      "default_value": "Записаться на диагностику",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_stashevsky_hero_primary_note",
+      "label": "Hero primary note",
+      "name": "hero_primary_note",
+      "type": "text",
+      "default_value": "(бесплатно)",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_stashevsky_hero_secondary_label",
+      "label": "Hero secondary button label",
+      "name": "hero_secondary_label",
+      "type": "text",
+      "default_value": "Оставить заявку",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_stashevsky_hero_about_label",
+      "label": "Hero about label",
+      "name": "hero_about_label",
+      "type": "text",
+      "default_value": "о компании",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_stashevsky_hero_partner_note",
+      "label": "Hero partner note",
+      "name": "hero_partner_note",
+      "type": "text",
+      "default_value": "Полное сервисное сопровождение и поддержка на всём сроке ремонта",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_stashevsky_partner_heading",
+      "label": "Partner heading",
+      "name": "partner_heading",
+      "type": "text",
+      "default_value": "официальный партнер",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_stashevsky_partner_logos",
+      "label": "Partner logos",
+      "name": "partner_logos",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add logo",
+      "min": 0,
+      "max": 0,
+      "collapsed": "",
+      "rows_per_page": 20,
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_partner_logo_image",
+          "label": "Logo image",
+          "name": "logo_image",
+          "type": "image",
+          "return_format": "url",
+          "preview_size": "medium",
+          "library": "all",
+          "mime_types": "",
+          "parent_repeater": "field_stashevsky_partner_logos"
+        }
+      ]
+    },
+    {
+      "key": "field_stashevsky_tab_hero_adv",
+      "label": "Hero adv",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_stashevsky_hero_adv_cards",
+      "label": "Adv cards",
+      "name": "adv_cards",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add card",
+      "min": 0,
+      "max": 0,
+      "collapsed": "",
+      "rows_per_page": 20,
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_hero_adv_title",
+          "label": "Card title",
+          "name": "card_title",
+          "type": "text",
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "parent_repeater": "field_stashevsky_hero_adv_cards"
+        },
+        {
+          "key": "field_stashevsky_hero_adv_text",
+          "label": "Card text",
+          "name": "card_text",
+          "type": "text",
+          "maxlength": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "parent_repeater": "field_stashevsky_hero_adv_cards"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Front page hero responsive background images",
+  "show_in_rest": 0,
+  "modified": 1764192000
+}

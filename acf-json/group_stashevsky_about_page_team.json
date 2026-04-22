@@ -1,0 +1,92 @@
+{
+  "key": "group_stashevsky_about_page_team",
+  "title": "About - Team Section",
+  "fields": [
+    {
+      "key": "field_stashevsky_about_team_heading",
+      "label": "Section Heading",
+      "name": "about_year_practic_heading",
+      "type": "text",
+      "default_value": "10+ лет практики в ремонте двигателей и сложных узлов"
+    },
+    {
+      "key": "field_stashevsky_about_year_practic_gaps",
+      "label": "Cards Gaps (Spacing)",
+      "name": "about_year_practic_gaps",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Gap",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_about_gap_pos",
+          "label": "Position (Index)",
+          "name": "position",
+          "type": "number"
+        },
+        {
+          "key": "field_stashevsky_about_gap_desktop",
+          "label": "Show on Desktop",
+          "name": "desktop",
+          "type": "true_false",
+          "default_value": 0,
+          "ui": 1
+        },
+        {
+          "key": "field_stashevsky_about_gap_mobile",
+          "label": "Show on Mobile",
+          "name": "mobile",
+          "type": "true_false",
+          "default_value": 0,
+          "ui": 1
+        }
+      ]
+    },
+    {
+      "key": "field_stashevsky_about_team_cards",
+      "label": "Team Members",
+      "name": "about_year_practic_cards",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Member",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_about_member_photo",
+          "label": "Photo",
+          "name": "photo",
+          "type": "image",
+          "return_format": "array"
+        },
+        {
+          "key": "field_stashevsky_about_member_name",
+          "label": "Name",
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_about_member_job",
+          "label": "Job Title",
+          "name": "job",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_about_member_experience",
+          "label": "Experience",
+          "name": "experience",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "templates/template-about.php"
+      }
+    ]
+  ],
+  "menu_order": 10,
+  "active": true,
+  "description": "Team members section for About page"
+}

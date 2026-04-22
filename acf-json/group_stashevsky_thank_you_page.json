@@ -1,0 +1,56 @@
+{
+    "key": "group_stashevsky_thank_you_page",
+    "title": "Thank You Page Settings",
+    "fields": [
+        {
+            "key": "field_stashevsky_thank_you_title",
+            "label": "Title",
+            "name": "thank_you_title",
+            "type": "text",
+            "instructions": "Main heading displayed on the Thank You page",
+            "default_value": "\u0421\u043f\u0430\u0441\u0438\u0431\u043e! \u0412\u0430\u0448\u0430 \u0437\u0430\u044f\u0432\u043a\u0430 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0430"
+        },
+        {
+            "key": "field_stashevsky_thank_you_subtitle",
+            "label": "Subtitle",
+            "name": "thank_you_subtitle",
+            "type": "textarea",
+            "instructions": "Description text below the heading",
+            "default_value": "\u041c\u044b \u0441\u0432\u044f\u0436\u0435\u043c\u0441\u044f \u0441 \u0432\u0430\u043c\u0438 \u0432 \u0431\u043b\u0438\u0436\u0430\u0439\u0448\u0435\u0435 \u0432\u0440\u0435\u043c\u044f \u0438 \u043e\u0442\u0432\u0435\u0442\u0438\u043c \u043d\u0430 \u0432\u0441\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u044b"
+        },
+        {
+            "key": "field_stashevsky_thank_you_button_text",
+            "label": "Button text",
+            "name": "thank_you_button_text",
+            "type": "text",
+            "instructions": "Text for the \"Go back\" button",
+            "default_value": "\u0412\u0435\u0440\u043d\u0443\u0442\u044c\u0441\u044f \u043e\u0431\u0440\u0430\u0442\u043d\u043e"
+        },
+        {
+            "key": "field_stashevsky_thank_you_footer_text",
+            "label": "Footer text",
+            "name": "thank_you_footer_text",
+            "type": "text",
+            "instructions": "Copyright text at the bottom of the page",
+            "default_value": "\u0412\u0441\u0435 \u043f\u0440\u0430\u0432\u0430 \u0437\u0430\u0449\u0438\u0449\u0435\u043d\u044b"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/template-thank-you.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for the Thank You (form success) page",
+    "show_in_rest": 0
+}

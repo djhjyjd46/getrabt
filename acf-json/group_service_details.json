@@ -1,0 +1,98 @@
+{
+	"key": "group_service_details",
+	"title": "Детали услуги",
+	"fields": [
+		{
+			"key": "field_price_list_title",
+			"label": "Заголовок прайс-листа",
+			"name": "price_list_title",
+			"type": "text",
+			"instructions": "Например: Стоимость ремонта двигателя",
+			"required": 0,
+			"default_value": "Стоимость диагностики"
+		},
+		{
+			"key": "field_price_list",
+			"label": "Прайс-лист",
+			"name": "price_list",
+			"aria-label": "",
+			"type": "repeater",
+			"instructions": "Добавьте позиции и их стоимость для этой услуги.",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"layout": "table",
+			"pagination": 0,
+			"min": 0,
+			"max": 0,
+			"collapsed": "",
+			"button_label": "Добавить позицию",
+			"rows_per_page": 20,
+			"sub_fields": [
+				{
+					"key": "field_item_title",
+					"label": "Наименование",
+					"name": "item_title",
+					"aria-label": "",
+					"type": "text",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "70%",
+						"class": "",
+						"id": ""
+					},
+					"default_value": "",
+					"maxlength": "",
+					"placeholder": "Пример: Первичная диагностика автомобиля",
+					"prepend": "",
+					"append": ""
+				},
+				{
+					"key": "field_item_price",
+					"label": "Стоимость",
+					"name": "item_price",
+					"aria-label": "",
+					"type": "text",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "30%",
+						"class": "",
+						"id": ""
+					},
+					"default_value": "",
+					"maxlength": "",
+					"placeholder": "Пример: БЕСПЛАТНО или ОТ 200 ZL",
+					"prepend": "",
+					"append": ""
+				}
+			]
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "post_type",
+				"operator": "==",
+				"value": "service"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"description": "",
+	"show_in_rest": 0,
+	"modified": 1712147300
+}

@@ -1,0 +1,81 @@
+{
+  "key": "group_stashevsky_front_page_counters",
+  "title": "Front Page Counters",
+  "fields": [
+    {
+      "key": "field_stashevsky_counters_label",
+      "label": "Лейбл секции",
+      "name": "counters_label",
+      "type": "text",
+      "default_value": "преимущества"
+    },
+    {
+      "key": "field_stashevsky_counters_heading",
+      "label": "Заголовок секции",
+      "name": "counters_heading",
+      "type": "text",
+      "default_value": "1000+ сложных случаев решены без повторных ремонтов"
+    },
+    {
+      "key": "field_stashevsky_counters_duration",
+      "label": "Длительность анимации (сек)",
+      "name": "counters_duration",
+      "type": "number",
+      "default_value": 2
+    },
+    {
+      "key": "field_stashevsky_counters_list",
+      "label": "Карточки счетчиков",
+      "name": "counters_list",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Добавить счетчик",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_counter_start_value",
+          "label": "Начальное значение",
+          "name": "start_value",
+          "type": "text",
+          "default_value": "0",
+          "wrapper": {
+            "width": "50"
+          }
+        },
+        {
+          "key": "field_stashevsky_counter_end_value",
+          "label": "Конечное значение",
+          "name": "end_value",
+          "type": "text",
+          "default_value": "1000+",
+          "wrapper": {
+            "width": "50"
+          }
+        },
+        {
+          "key": "field_stashevsky_counter_label",
+          "label": "Подпись (верхняя)",
+          "name": "label",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_counter_description",
+          "label": "Описание (нижнее)",
+          "name": "description",
+          "type": "textarea",
+          "rows": 2
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 50,
+  "active": true
+}

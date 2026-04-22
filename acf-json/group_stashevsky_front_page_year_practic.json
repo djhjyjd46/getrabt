@@ -1,0 +1,145 @@
+{
+  "key": "group_stashevsky_front_page_year_practic",
+  "title": "Front Page Year Practic",
+  "fields": [
+    {
+      "key": "field_stashevsky_yp_tab_header",
+      "label": "Заголовок и описание",
+      "name": "",
+      "type": "tab",
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_stashevsky_year_practic_heading",
+      "label": "Заголовок",
+      "name": "year_practic_heading",
+      "type": "text"
+    },
+    {
+      "key": "field_stashevsky_year_practic_subtitle",
+      "label": "Подзаголовок",
+      "name": "year_practic_subtitle",
+      "type": "textarea",
+      "new_lines": "br",
+      "rows": 2
+    },
+    {
+      "key": "field_stashevsky_yp_tab_cards",
+      "label": "Карточки",
+      "name": "",
+      "type": "tab",
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_stashevsky_year_practic_cards",
+      "label": "Карточки практики (10+ лет)",
+      "name": "year_practic_cards",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Добавить карточку",
+      "min": 0,
+      "max": 0,
+      "collapsed": "field_stashevsky_yp_title",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_yp_avatar",
+          "label": "Аватарка",
+          "name": "avatar",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "thumbnail",
+          "library": "all",
+          "wrapper": {
+            "width": "50"
+          }
+        },
+        {
+          "key": "field_stashevsky_yp_title",
+          "label": "Заголовок",
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_yp_text",
+          "label": "Текст",
+          "name": "text",
+          "type": "textarea",
+          "new_lines": "br",
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "key": "field_stashevsky_yp_tab_gaps",
+      "label": "Пустые ячейки",
+      "name": "",
+      "type": "tab",
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_stashevsky_year_practic_gaps",
+      "label": "Настройки пустых слотов",
+      "name": "year_practic_gaps",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Добавить пустую ячейку",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_yp_gap_pos",
+          "label": "Позиция в сетке (1-indexed)",
+          "name": "position",
+          "type": "number",
+          "min": 1,
+          "default_value": 1
+        },
+        {
+          "key": "field_stashevsky_yp_gap_desktop",
+          "label": "Десктоп (>= 1366px)",
+          "name": "desktop",
+          "type": "true_false",
+          "message": "Показывать на десктопе",
+          "default_value": 1,
+          "ui": 1
+        },
+        {
+          "key": "field_stashevsky_yp_gap_tablet",
+          "label": "Планшет (768px - 1366px)",
+          "name": "tablet",
+          "type": "true_false",
+          "message": "Показывать на планшете",
+          "default_value": 1,
+          "ui": 1
+        },
+        {
+          "key": "field_stashevsky_yp_gap_mobile",
+          "label": "Мобильный (до 768px)",
+          "name": "mobile",
+          "type": "true_false",
+          "message": "Показывать на мобильном",
+          "default_value": 0,
+          "ui": 1
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 99,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": ""
+}

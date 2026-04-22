@@ -1,0 +1,186 @@
+{
+    "key": "group_stashevsky_contact_page",
+    "title": "Contact Page",
+    "fields": [
+        {
+            "key": "field_stashevsky_contact_title",
+            "label": "Title",
+            "name": "contact_title",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Где нас найти и как до нас добраться",
+            "placeholder": "",
+            "maxlength": "",
+            "rows": 2,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_stashevsky_contact_subtitle",
+            "label": "Subtitle",
+            "name": "contact_subtitle",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Выберите адрес, чтобы посмотреть на карте",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_stashevsky_contact_offices",
+            "label": "Offices",
+            "name": "contact_offices",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Office",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_office_address",
+                    "label": "Address",
+                    "name": "office_address",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "Mokotów, Ojcowska 2",
+                    "rows": 2,
+                    "new_lines": "br"
+                }
+            ]
+        },
+        {
+            "key": "field_stashevsky_contact_map_url",
+            "label": "Map Iframe URL",
+            "name": "contact_map_url",
+            "type": "text",
+            "instructions": "Paste only the 'src' value of the Google Maps iframe",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "https://www.google.com/maps/embed?..."
+        },
+        {
+            "key": "field_stashevsky_contact_phones",
+            "label": "Phones",
+            "name": "contact_phones",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Phone",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_contact_phone_number",
+                    "label": "Phone Number",
+                    "name": "phone_number",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "+48 500 400 124",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": ""
+                }
+            ]
+        },
+        {
+            "key": "field_stashevsky_contact_cta_title",
+            "label": "CTA Title",
+            "name": "contact_cta_title",
+            "type": "textarea",
+            "default_value": "Начните ремонт с точной диагностики",
+            "rows": 2,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_stashevsky_contact_cta_subtitle",
+            "label": "CTA Subtitle",
+            "name": "contact_cta_subtitle",
+            "type": "textarea",
+            "default_value": "Компьютерная диагностика автомобиля за 30 минут. Выявим проблемы и сэкономим вам тысячи на ремонте",
+            "rows": 3,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_stashevsky_contact_cta_btn_text",
+            "label": "CTA Button Text",
+            "name": "contact_cta_btn_text",
+            "type": "text",
+            "default_value": "\u041e\u0442\u043f\u0440\u0430\u0432\u0438\u0442\u044c \u0437\u0430\u044f\u0432\u043a\u0443"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/template-contact.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0
+}

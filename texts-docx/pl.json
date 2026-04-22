@@ -1,0 +1,2001 @@
+{
+  "common": {
+    "opt_services_title": "Usługi",
+    "opt_all_services_text": "Wszystkie usługi",
+    "opt_menu_title": "Menu",
+    "footer_copyright_text": "© 2024 Remzone. Wszelkie prawa zastrzeżone.",
+    "footer_privacy_link_text": "Polityka prywatności",
+    "callback_modal_title": "Zamów oddzwonienie",
+    "callback_modal_subtitle": "Oddzwonimy do Ciebie wkrótce",
+    "consent_text": "Zgadzam się z",
+    "privacy_link_text": "Polityką prywatności",
+    "form_name_placeholder": "Imię",
+    "form_phone_placeholder": "Telefon",
+    "form_message_placeholder": "Wiadomość",
+    "form_comment_placeholder": "Komentarz (opcjonalnie)",
+    "breadcrumbs_title": "Strona główna",
+    "trust_steps_title": "5000+ właścicieli aut zaufało nam i wraca regularnie",
+    "trust_steps": [
+      {
+        "title": "6 dni w tygodniu",
+        "desc": ""
+      },
+      {
+        "title": "Do 12 miesięcy gwarancji na robociznę i części",
+        "desc": ""
+      },
+      {
+        "title": "17 mechaników z doświadczeniem od 5 do 25+ lat",
+        "desc": ""
+      },
+      {
+        "title": "Bezpłatna diagnostyka wstępna — na stałe w ofercie",
+        "desc": ""
+      },
+      {
+        "title": "2 poziomy kontroli jakości przed wydaniem auta",
+        "desc": ""
+      },
+      {
+        "title": "1 dzień — średni czas typowej naprawy",
+        "desc": ""
+      }
+    ]
+  },
+  "pages": {
+    "front_page": {
+      "hero_heading": "5,000+ vehicles servicedвЂ”and we care about more than just your car.",
+      "hero_description": "We document every stage with photos, no work begins without your approval, no surprise price changes ever, up to 12 months warranty on labor and parts.",
+      "hero_primary_label": "Book a free diagnostic",
+      "hero_primary_note": "(free)",
+      "hero_secondary_label": "Request a quote",
+      "hero_about_label": "About us",
+      "hero_partner_note": "Full service support and transparent process throughout the repair",
+      "partner_heading": "Official partner",
+      "adv_cards": [
+        {
+          "card_title": "Open 7 days a week",
+          "card_text": "Convenient hours to fit your schedule"
+        },
+        {
+          "card_title": "Up to 12-month warranty",
+          "card_text": "Confidence in work and parts used"
+        },
+        {
+          "card_title": "Free 30-minute diagnostic",
+          "card_text": "Quick initial check to identify issues"
+        },
+        {
+          "card_title": "1 day average turnaround",
+          "card_text": "Fast service without sacrificing quality"
+        }
+      ],
+      "advantage_heading": "We've helped 5,000+ car owners reduce costs and restore performance.",
+      "cards": [
+        {
+          "title": "Lower fuel consumption",
+          "items": [
+            {
+              "text": "After accurate diagnostics and engine repair, fuel usage dropped from 12.5 to 9.8 L/100 km вЂ” improved acceleration and lower city consumption."
+            }
+          ]
+        },
+        {
+          "title": "Restored power and responsiveness",
+          "items": [
+            {
+              "text": "Before: sluggish throttle response and hesitation. After: smooth, confident acceleration with no dips."
+            }
+          ]
+        },
+        {
+          "title": "Shortened braking distance",
+          "items": [
+            {
+              "text": "After servicing the brake system, stopping distance at 60 km/h decreased by an average of 5вЂ“7 meters."
+            }
+          ]
+        },
+        {
+          "title": "Stable engine performance",
+          "items": [
+            {
+              "text": "RPM fluctuation disappeared; engine runs smoothly and quietly."
+            }
+          ]
+        },
+        {
+          "title": "A/C that actually cools",
+          "items": [
+            {
+              "text": "After service, the cabin reaches comfortable temperature in 2вЂ“3 minutes instead of 10вЂ“15."
+            }
+          ]
+        },
+        {
+          "title": "Quieter cabin",
+          "items": [
+            {
+              "text": "After suspension repairs and replacing worn components, interior noise dropped noticeably."
+            }
+          ]
+        },
+        {
+          "title": "Smooth clutch operation",
+          "items": [
+            {
+              "text": "Gear shifts are now seamlessвЂ”no jerking, no slipping."
+            }
+          ]
+        },
+        {
+          "title": "More power with chip tuning",
+          "items": [
+            {
+              "text": "Up to 15-25% more power and torque without increasing fuel consumption."
+            }
+          ]
+        }
+      ],
+      "quiz_subtitle": "Diagnostic Quiz",
+      "quiz_title": "We'll help you understand what's happening with your car in just 2 minutes",
+      "quiz_description": "Answer a few quick questions and we'll identify the likely cause and recommended next steps. You'll also receive a free 30-minute computer diagnostic at our shop.",
+      "quiz_benefits_text": "Based on your answers, we can already narrow down the likely cause and the right type of diagnostic.",
+      "quiz_button_text": "Start quiz",
+      "quiz_next_button_text": "Next",
+      "quiz_prev_button_text": "Back",
+      "quiz_questions": [
+        {
+          "question_text": "What's bothering you most right now?",
+          "selection_type": "single",
+          "options": [
+            {
+              "option_text": "Engine (noise, vibration, loss of power, high fuel consumption)",
+              "is_default": false
+            },
+            {
+              "option_text": "Transmission (jerking, delays, rough shifting)",
+              "is_default": false
+            },
+            {
+              "option_text": "Brakes (squeaking, vibration, longer stopping distance)",
+              "is_default": false
+            },
+            {
+              "option_text": "Suspension / steering (clunking, pulling to one side, instability)",
+              "is_default": false
+            },
+            {
+              "option_text": "A/C or climate control (weak cooling, unpleasant odors)",
+              "is_default": false
+            },
+            {
+              "option_text": "Routine inspection / check-up",
+              "is_default": false
+            },
+            {
+              "option_text": "Other / not sure",
+              "is_default": false
+            }
+          ]
+        },
+        {
+          "question_text": "When did you first notice the issue?",
+          "selection_type": "single",
+          "options": [
+            {
+              "option_text": "Today / yesterday",
+              "is_default": false
+            },
+            {
+              "option_text": "A few days ago",
+              "is_default": false
+            },
+            {
+              "option_text": "A few weeks ago",
+              "is_default": false
+            },
+            {
+              "option_text": "It's been there for a while, but it's getting worse",
+              "is_default": false
+            },
+            {
+              "option_text": "No obvious symptoms вЂ” just a proactive check",
+              "is_default": false
+            }
+          ]
+        },
+        {
+          "question_text": "How is the car behaving right now?",
+          "selection_type": "single",
+          "options": [
+            {
+              "option_text": "I can drive it, but something feels off",
+              "is_default": false
+            },
+            {
+              "option_text": "It has gotten worse recently",
+              "is_default": false
+            },
+            {
+              "option_text": "A warning light / check engine is on",
+              "is_default": false
+            },
+            {
+              "option_text": "The car feels unstable",
+              "is_default": false
+            },
+            {
+              "option_text": "Everything seems fine, I just want to prevent future problems",
+              "is_default": false
+            }
+          ]
+        }
+      ],
+      "final_title": "Pre-form screen",
+      "final_description": "Based on your answers, we can already narrow down the likely cause and the right type of diagnostic. To pinpoint the issue and recommend the best solution, our specialist just needs to ask you 2вЂ“3 quick follow-up questions.",
+      "final_bullets": [
+        {
+          "bullet_text": "Confirm the symptoms"
+        },
+        {
+          "bullet_text": "Find a time that works for you"
+        },
+        {
+          "bullet_text": "Reserve your free 30-minute diagnostic slot"
+        }
+      ],
+      "final_note": "Your diagnostic is free вЂ” regardless of whether you choose to proceed with repairs.",
+      "name_placeholder": "Name",
+      "phone_placeholder": "Phone",
+      "submit_btn_text": "Get a consultation",
+      "year_practic_heading": "10+ years of hands-on experience with engines and complex systems вЂ” we take on the jobs others won't",
+      "year_practic_subtitle": "",
+      "year_practic_cards": [
+        {
+          "title": "\"My car broke down. I can't afford guesswork.\"",
+          "text": "We'll arrange towing and handle everything in one place вЂ” diagnose, explain clearly, and provide a concrete solution."
+        },
+        {
+          "title": "\"Something feels wrong, but no one can tell me what it is.\"",
+          "text": "Knocks, vibrations, warning lights вЂ” we find the root cause instead of replacing parts at random."
+        },
+        {
+          "title": "\"I don't want to be quoted for half the car.\"",
+          "text": "Targeted repairs and clear explanations вЂ” we show what's wrong and get your approval before starting."
+        },
+        {
+          "title": "\"I rely on this car every day вЂ” I need it fixed fast.\"",
+          "text": "We provide realistic timelines upfront so you know when you'll have your car back."
+        },
+        {
+          "title": "\"I'm not a car expert, and I don't want to become one.\"",
+          "text": "You don't have to. No jargon, no surprises. All work approved in advance with up to 12-month warranty."
+        },
+        {
+          "title": "\"I've already been to another shop, and it only got worse.\"",
+          "text": "We specialize in complicated and neglected cases. Multiple specialists work together to identify and fix the real issue."
+        },
+        {
+          "title": "\"I want everything done in one place.\"",
+          "text": "Maintenance, diagnostics, engines, transmission, brakes, climate control, detailingвЂ”all under one roof with one quality standard."
+        },
+        {
+          "title": "\"The car runs, but it just doesn't feel right anymore.\"",
+          "text": "Chip tuning and performance optimization for smoother everyday driving."
+        }
+      ],
+      "counters_label": "Why choose us",
+      "counters_heading": "1,000+ complex cases solved вЂ” without repeat repairs",
+      "counters_list": [
+        {
+          "start_value": 0,
+          "end_value": "5000",
+          "label": "vehicles serviced",
+          "description": "We know where to look to find the real cause"
+        },
+        {
+          "start_value": 0,
+          "end_value": "1300",
+          "label": "returning customers",
+          "description": "People come back because of transparent service and quality work"
+        },
+        {
+          "start_value": 0,
+          "end_value": "2",
+          "label": "locations in Warsaw",
+          "description": "Choose the one that's more convenient for you"
+        }
+      ],
+      "big_slider_slides": [
+        {
+          "slide_heading": "Comfortable waiting area",
+          "slide_description": "Coffee, cold drinks, cookies, sofas, a big screen, and a PlayStation 5вЂ”so waiting actually feels relaxing."
+        }
+      ],
+      "process_heading": "How it works",
+      "process_steps": [
+        {
+          "step_title": "You send a request вЂ” we reply within 30 seconds",
+          "step_text": "We contact you immediately, clarify the situation and, if needed, ask for photos or a short video."
+        },
+        {
+          "step_title": "We schedule your visit and send a reminder",
+          "step_text": "We find a convenient time, confirm the appointment and send a reminder."
+        },
+        {
+          "step_title": "We run diagnostics and agree on the repair plan",
+          "step_text": "We inspect the car, explain options in plain language and present clear choices."
+        },
+        {
+          "step_title": "We repair your car in the most convenient way for you",
+          "step_text": "Leave the car with our manager or wait in a comfortable area вЂ” we keep you updated."
+        },
+        {
+          "step_title": "You pick up your car with a photo report and warranty",
+          "step_text": "We show what was done and provide up to 12 months warranty on work and parts."
+        }
+      ],
+      "diagnostic_title": "We'll assess the issue from a photo вЂ” and check your car for free",
+      "diagnostic_subtitle": "Send us a photo or short video of the problem. We'll suggest the likely cause, estimate the scope of work, and reserve your free 30-minute diagnostic.",
+      "diagnostic_description": "",
+      "diagnostic_button_text": "Get an estimate from a photo",
+      "diagnostic_upload_text": "Upload a photo or video",
+      "diagnostic_upload_hint": "If you have a dashboard warning message, visible damage, or a video of the issue вЂ” attach it. It helps us give you a more accurate estimate.",
+      "reviews_title": "1,300+ customers have chosen Remzone as their go-to auto shop",
+      "faq_title": "Frequently asked questions",
+      "faq_list": [
+        {
+          "question": "What services do you offer?",
+          "answer": "We provide a full range of auto repair and maintenance services: routine service, computerized diagnostics, engine and transmission repair, suspension, brakes, and steering. We also handle electrical repairs, tire service, wheel alignment, and professional detailing."
+        },
+        {
+          "question": "Can you inspect a car before I buy it?",
+          "answer": "Yes. We perform comprehensive pre-purchase inspections, including computerized diagnostics and detailed checks of the engine, transmission, suspension, and brakesвЂ” helping you avoid hidden problems and unexpected costs."
+        },
+        {
+          "question": "Do you offer urgent repairs?",
+          "answer": "Yes. If your car breaks down, contact us for fast diagnostics and repair. If needed, we'll help arrange towing and get your vehicle in as quickly as possible."
+        },
+        {
+          "question": "Can we identify the problem before I visit?",
+          "answer": "OftenвЂ”yes. Send us a photo or video (dashboard warnings, unusual behaviour, visible damage). We'll review it and give you a preliminary assessment."
+        },
+        {
+          "question": "Is the diagnostic really free and no-obligation?",
+          "answer": "Yes. The diagnostic is free regardless of your decision about repairs. You receive clear informationвЂ”and you choose what happens next."
+        },
+        {
+          "question": "What if additional issues are found?",
+          "answer": "We contact you, explain what we discovered and why it matters, and discuss your options. No work begins without your approval."
+        },
+        {
+          "question": "How long does a repair take?",
+          "answer": "It depends on the issue. We provide a realistic timeframe upfront and keep you informed throughout. Many problems can be resolved in a single visit."
+        },
+        {
+          "question": "How do I know what was actually done?",
+          "answer": "We document every job with photos. When you pick up your car, we show you exactly what was repaired or replaced."
+        },
+        {
+          "question": "What warranty do you offer?",
+          "answer": "Up to 12 months on labor and parts. We stand behind our work."
+        }
+      ],
+      "problem_form_title": "Feel like something's off with your car? Book a free diagnostic",
+      "problem_form_subtitle": "We'll inspect your vehicle, explain the cause of the issue, and recommend the best next step.",
+      "problem_form_note": "Free diagnostics. No obligation. Fast response.",
+      "problem_form_bullets": [
+        {
+          "text": "Free diagnostics вЂ” no obligation"
+        },
+        {
+          "text": "Fast response вЂ” we reply quickly"
+        },
+        {
+          "text": "Photo documentation on every job"
+        }
+      ],
+      "problem_form_button_text": "Book an appointment",
+      "problem_form_upload_text": "Upload a photo or video",
+      "problem_form_upload_hint": "If you have a dashboard warning message, visible damage, or a video вЂ” attach it to help our assessment."
+    },
+    "services_page": {
+      "hero_h1": "All servicesвЂ”from routine maintenance to complex engine repairsвЂ”in one place",
+      "hero_desc": "Fair pricing and up to 12-month warranty on all work",
+      "hero_btn_text": "Book a diagnostic",
+      "services_heading": "Our services",
+      "services_filter_all": "All",
+      "services_row_link": "Learn more"
+    },
+    "contact_page": {
+      "contact_title": "Gdzie nas znaleźć i jak do nas dotrzeć",
+      "contact_subtitle": "Wybierz adres, aby zobaczyć na mapie",
+      "contact_offices": [
+        {
+          "office_address": "Mokotów, Ojcowska 2"
+        },
+        {
+          "office_address": "Białołęka, Brzeziny 6"
+        }
+      ],
+      "contact_phones": [
+        {
+          "phone_number": "+48 509 225 555"
+        },
+        {
+          "phone_number": "+48 500 400 124"
+        }
+      ],
+      "contact_cta_title": "Zacznij od trafnej diagnostyki",
+      "contact_cta_subtitle": "Wykonamy bezpłatną diagnostykę wstępną, sprawdzimy najważniejsze elementy auta i podpowiemy, jaki zakres naprawy będzie najlepszy w Twojej ситуации.",
+      "contact_cta_btn_text": "Umów bezpłatną diagnostykę"
+    },
+    "blog_page": {
+      "blog_h1": "Poradniki i praktyczne wskazówki od naszego serwisu"
+    },
+    "about_page": {
+      "hero_h1": "Auto serwis przy którym nie szukasz już alternatywy",
+      "hero_btn_text": "Umów wizytę",
+      "hero_desc": "Pracujemy z raportami fotograficznymi, ustalimy koszt przed rozpoczęciem i udzielamy gwarancji do 12 miesięcy.",
+      "about_stats_heading": "20+ usług, jeden serwis i pełna odpowiedzialność za efekt",
+      "about_stats": [
+        {
+          "stat_value": "5000+",
+          "stat_description": "obsłużonych samochodów"
+        },
+        {
+          "stat_value": "1000+",
+          "stat_description": "złożonych przypadków rozwiązanych"
+        },
+        {
+          "stat_value": "1300+",
+          "stat_description": "klientów wraca regularnie"
+        }
+      ],
+      "about_rating_value": "4,8",
+      "about_rating_desc": "średnia ocen klientów",
+      "about_rating_btn_text": "OPINIE",
+      "about_year_practic_heading": "Zespół, który naprawdę zna się na naprawie samochodów",
+      "about_year_practic_cards": [
+        {
+          "name": "Piotr",
+          "job": "Doradca serwisowy",
+          "experience": "14 lat doświadczenia"
+        },
+        {
+          "name": "Maksym",
+          "job": "Mechanik samochodowy",
+          "experience": "8 lat doświadczenia"
+        },
+        {
+          "name": "Aleksander",
+          "job": "Elektryk samochodowy / diagnosta",
+          "experience": "5 lat doświadczenia"
+        },
+        {
+          "name": "Witalij",
+          "job": "Blacharz",
+          "experience": "3 lata doświadczenia"
+        },
+        {
+          "name": "Anatolij",
+          "job": "Lakiernik samochodowy",
+          "experience": "6 lat doświadczenia"
+        },
+        {
+          "name": "Dawid",
+          "job": "Wulkanizator",
+          "experience": "2 lata doświadczenia"
+        }
+      ],
+      "cta_title": "Zacznij od trafnej diagnostyki",
+      "cta_subtitle": "Wykonamy bezpłatną diagnostykę wstępną, sprawdzimy najważniejsze elementy auta i podpowiemy, jaki zakres naprawy będzie najlepszy w Twojej sytuacji.",
+      "cta_btn_text": "Umów bezpłatną diagnostykę",
+      "reviews_title": "1300+ klientów wybrało Remzone jako swój stały warsztat"
+    }
+  },
+  "services": {
+    "Р‘РµСЃРїР»Р°С‚РЅР°СЏ РґРёР°РіРЅРѕСЃС‚РёРєР°": {
+      "hero_h1": "Vehicle Computer Diagnostics",
+      "hero_desc": "We identify up to 90% of issues during the diagnostic.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why diagnostics today saves you money tomorrow",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "System errors hide real problems",
+          "slide_text": "One system error can hide 2вЂ“3 real problems. Without proper diagnostics, repairs often address only part of the issueвЂ”and you end up paying twice."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Check Engine increases costs",
+          "slide_text": "Driving with the Check Engine light on can double the repair cost. Electronic faults quickly turn into mechanical damage."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Early diagnosis saves money",
+          "slide_text": "A 30-minute diagnostic helps you avoid unnecessary replacements and guesswork."
+        }
+      ],
+      "price_list_title": "Computer Diagnostics Pricing",
+      "price_list": [
+        {
+          "item_title": "Full computer diagnostic",
+          "item_price": "Free"
+        },
+        {
+          "item_title": "Reading and clearing fault codes (OBD2, VCDS, Launch, Bosch)",
+          "item_price": "Free"
+        },
+        {
+          "item_title": "Resetting service intervals",
+          "item_price": "Free"
+        },
+        {
+          "item_title": "New component adaptation",
+          "item_price": "from 200 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "What's included in a vehicle computer diagnostic?",
+          "answer": "Our auto electrician reads fault codes across all major control modules, checks live data in real time, and analyzes system behavior under load. The goal is to pinpoint the root cause вЂ” not just confirm that an error exists."
+        },
+        {
+          "question": "How long does the diagnostic take?",
+          "answer": "On average, about 30 minutes. That's enough time to understand what's happening and clearly explain your options."
+        },
+        {
+          "question": "Is the diagnostic really free?",
+          "answer": "Yes. The diagnostic remains free whether you proceed with repairs or not. You receive the information - and decide what to do next."
+        },
+        {
+          "question": "What happens after the diagnostic?",
+          "answer": "We explain the results in plain language, outline possible solutions, and provide a realistic timeframe and cost estimate. No upsells. No extra work without your approval."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ С…РѕРґРѕРІРѕР№ С‡Р°СЃС‚Рё": {
+      "hero_h1": "Suspension Repair",
+      "hero_desc": "We eliminate clunks and play вЂ” so your car feels stable and smooth at any speed.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why you shouldn't ignore clunks and looseness",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Worn suspension increases costs",
+          "slide_text": "A worn suspension component increases load on nearby partsвЂ”repairs can end up costing 2вЂ“3x more."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Accelerates tire wear",
+          "slide_text": "Play and clunking accelerate tire wearвЂ”tire life can drop by 20вЂ“40%."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Affects safety",
+          "slide_text": "A faulty suspension increases stopping distance and reduces stability."
+        }
+      ],
+      "price_list_title": "Suspension Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Shock absorber replacement",
+          "item_price": "front: from 300 zЕ‚, rear: from 150 zЕ‚"
+        },
+        {
+          "item_title": "Spring replacement (front/rear)",
+          "item_price": "front: from 300 zЕ‚, rear: from 150 zЕ‚"
+        },
+        {
+          "item_title": "Strut mount bearing replacement",
+          "item_price": "front: from 300 zЕ‚, rear: from 300 zЕ‚"
+        },
+        {
+          "item_title": "Control arm replacement",
+          "item_price": "from 100 zЕ‚"
+        },
+        {
+          "item_title": "Ball joint replacement",
+          "item_price": "from 150 zЕ‚, assembly: from 200 zЕ‚"
+        },
+        {
+          "item_title": "Stabilizer bushings replacement",
+          "item_price": "from 80 zЕ‚ each"
+        },
+        {
+          "item_title": "Subframe replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Rear axle beam replacement",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "Bushing (silent block) replacement",
+          "item_price": "from 150 zЕ‚"
+        },
+        {
+          "item_title": "Suspension inspection",
+          "item_price": "Free"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "How can I tell there's an issue with the suspension?",
+          "answer": "Clunking over bumps, vibrations, pulling to one side, uneven tire wear, or instability at higher speeds are common signs."
+        },
+        {
+          "question": "Can I keep driving if there's a clunking sound?",
+          "answer": "Technically yes, but worn components often damage surrounding parts. Repairs become more complex and expensive."
+        },
+        {
+          "question": "Will you just replace everything?",
+          "answer": "No. We show you exactly what's worn, explain the cause, and offer options. Only necessary components are replaced."
+        },
+        {
+          "question": "How long does suspension repair take?",
+          "answer": "It depends on the scope, but many repairs are completed in a single visit. We provide timing and cost upfront."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ Рё СЃРµСЂРІРёСЃ РґРёРІРёРіР°С‚РµР»СЏ": {
+      "hero_h1": "Engine Repair & Service",
+      "hero_desc": "We fix the root causeвЂ”often without a full rebuild.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why you shouldn't postpone engine repairs",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Overheating causes rapid damage",
+          "slide_text": "Engine overheating can damage the cylinder head within just a few trips."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Fault codes multiply",
+          "slide_text": "Fault codes don't disappear on their own; they often turn into mechanical failures."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Leaks spread damage",
+          "slide_text": "Small leaks and worn seals spread to adjacent components, increasing total repair scope and cost."
+        }
+      ],
+      "price_list_title": "Engine Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Valve cover gasket replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Head gasket replacement",
+          "item_price": "from 2,500 zЕ‚"
+        },
+        {
+          "item_title": "Valve stem seal replacement",
+          "item_price": "from 1,200 zЕ‚"
+        },
+        {
+          "item_title": "Valve adjustment",
+          "item_price": "from 800 zЕ‚"
+        },
+        {
+          "item_title": "Cylinder head replacement",
+          "item_price": "from 2,500 zЕ‚"
+        },
+        {
+          "item_title": "Cylinder head repair",
+          "item_price": "from 800 zЕ‚ + removal/installation"
+        },
+        {
+          "item_title": "Oil pan replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Engine mount replacement",
+          "item_price": "from 200 zЕ‚ each"
+        },
+        {
+          "item_title": "Engine rebuild",
+          "item_price": "from 8,000 zЕ‚"
+        },
+        {
+          "item_title": "Piston and piston ring replacement",
+          "item_price": "from 6,000 zЕ‚"
+        },
+        {
+          "item_title": "Crankshaft bearing replacement",
+          "item_price": "from 800 zЕ‚"
+        },
+        {
+          "item_title": "Front crankshaft seal replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Rear crankshaft seal replacement",
+          "item_price": "from 1,200 zЕ‚"
+        },
+        {
+          "item_title": "Accessory drive belt replacement",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Sensor replacement (MAF, oxygen, knock)",
+          "item_price": "from 150 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why is my car using more oil?",
+          "answer": "Most often it's worn seals, crankcase ventilation issues, or turbo wear. Early stages may not affect performance, but over time this leads to carbon buildup."
+        },
+        {
+          "question": "What's worseвЂ”overheating or driving with a fault code?",
+          "answer": "Overheating causes rapid and expensive damage, such as a warped cylinder head. A fault code may develop more slowly but can still damage internal components."
+        },
+        {
+          "question": "Can I avoid replacing the engine?",
+          "answer": "In many cases, yes. Targeted repairs solve most problems when diagnosed early. A full rebuild is recommended only when diagnostics clearly justify it."
+        },
+        {
+          "question": "Why is the engine losing power without error codes?",
+          "answer": "Common causes include mechanical wear, timing deviation, intake leaks, or turbo issues."
+        }
+      ]
+    },
+    "РўРµС…РЅРёС‡РµСЃРєРѕРµ РѕР±СЃР»СѓР¶РёРІР°РЅРёРµ (Р·Р°РјРµРЅР° РјР°СЃР»Р°, С„РёР»СЊС‚СЂРѕРІ)": {
+      "hero_h1": "Vehicle Maintenance (Oil & Filter Changes)",
+      "hero_desc": "A service visit that leaves your engine running quieter and smoother.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why on-time maintenance costs less",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Old oil loses protection",
+          "slide_text": "Old oil loses its protective properties after about 8,000вЂ“10,000 kmвЂ”even if the engine seems fine."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Clogged filters increase strain",
+          "slide_text": "Clogged filters increase strain on the engine and the ventilation system, accelerating wear."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Skipped maintenance costs more",
+          "slide_text": "Skipping scheduled maintenance often leads to higher fuel and oil consumption."
+        }
+      ],
+      "price_list_title": "Maintenance Pricing",
+      "price_list": [
+        {
+          "item_title": "Engine oil change",
+          "item_price": "from 189 zЕ‚"
+        },
+        {
+          "item_title": "Air filter replacement",
+          "item_price": "from 40 zЕ‚"
+        },
+        {
+          "item_title": "Cabin filter replacement",
+          "item_price": "from 40 zЕ‚"
+        },
+        {
+          "item_title": "Fuel filter replacement",
+          "item_price": "from 40 zЕ‚"
+        },
+        {
+          "item_title": "Spark plug replacement (gasoline)",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Glow plug replacement (diesel)",
+          "item_price": "from 300 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "How do I know it's time to change the oil?",
+          "answer": "Follow mileage, driving style, and manufacturer recommendations. Even without a warning light, the oil may no longer protect the engine properly."
+        },
+        {
+          "question": "Can I go slightly over the oil-change interval?",
+          "answer": "A small one-time delay is usually not critical. But regularly extending intervals accelerates engine and lubrication system wear."
+        },
+        {
+          "question": "Do I really need to replace filters with the oil?",
+          "answer": "Yes. An old filter reduces the effectiveness of fresh oil."
+        },
+        {
+          "question": "What do I gain from routine maintenance?",
+          "answer": "Quieter, more stable engine operation, proper lubrication, lower wear, and confidence in daily reliability."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ С‚РѕСЂРјРѕР·РЅРѕР№ СЃРёСЃС‚РµРјС‹": {
+      "hero_h1": "Brake System Repair & Service",
+      "hero_desc": "We restore predictable, confident braking.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why you shouldn't delay brake repairs",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Worn pads increase stopping distance",
+          "slide_text": "Worn brake pads can increase stopping distance by 5вЂ“10 metersвЂ”even at moderate speeds."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Uneven wear doubles costs",
+          "slide_text": "Uneven wear overloads rotors and calipers, potentially doubling repair costs."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Vibration leads to replacement",
+          "slide_text": "Brake vibration often starts small but can quickly lead to rotor replacement."
+        }
+      ],
+      "price_list_title": "Brake Repair & Service Pricing",
+      "price_list": [
+        {
+          "item_title": "Brake pad replacement (front and rear)",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Brake rotor and drum replacement",
+          "item_price": "from 350 zЕ‚"
+        },
+        {
+          "item_title": "Brake caliper repair and replacement",
+          "item_price": "from 150 zЕ‚"
+        },
+        {
+          "item_title": "Brake cylinder and vacuum booster replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Brake system bleed and brake fluid replacement",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Caliper guide pin lubrication",
+          "item_price": "from 150 zЕ‚"
+        },
+        {
+          "item_title": "Brake hose and line replacement",
+          "item_price": "from 150 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why can the brakes feel off even if the pads aren't worn?",
+          "answer": "Often the issue isn't the padsвЂ”but calipers, guide pins, or uneven system operation."
+        },
+        {
+          "question": "Do I need brake repair if they squeak but still stop?",
+          "answer": "Squeaking already signals imbalance. Even if braking feels acceptable, performance may drop under emergency conditions."
+        },
+        {
+          "question": "Why can stopping distance increase without obvious warning?",
+          "answer": "Overheating, uneven wear, or old brake fluid. These changes are subtle but directly affect braking efficiency."
+        },
+        {
+          "question": "Can I replace just the pads without checking the whole system?",
+          "answer": "You can, but it may only be temporary. Without evaluating rotors, calipers, and fluid condition, the issue may return."
+        }
+      ]
+    },
+    "РЁРёРЅРѕРјРѕРЅС‚Р°Р¶": {
+      "hero_h1": "Tire Service",
+      "hero_desc": "Fast, carefulвЂ”without damaging your rims.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Your tires are your car's only contact with the road",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Improper balancing increases strain",
+          "slide_text": "Improper balancing increases strain on suspension and steering components."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Worn tires increase stopping distance",
+          "slide_text": "Worn or incorrectly installed tires increase stopping distanceвЂ”especially in wet conditions."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Low pressure raises fuel consumption",
+          "slide_text": "Low tire pressure accelerates wear and raises fuel consumption."
+        }
+      ],
+      "price_list_title": "Tire Service Pricing",
+      "price_list": [
+        {
+          "item_title": "Puncture repair",
+          "item_price": "from 50 zЕ‚"
+        },
+        {
+          "item_title": "Tire removal, installation, and balancing",
+          "item_price": "from 150 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why does the car feel different after new tires?",
+          "answer": "New tires vary in stiffness and tread pattern. The key indicator is no vibration or pulling."
+        },
+        {
+          "question": "Do I need to check tire pressure after service?",
+          "answer": "Yes. Incorrect pressure is a leading cause of uneven wear and increased fuel consumption."
+        },
+        {
+          "question": "Why is balancing important even without vibration?",
+          "answer": "Imbalance may not show immediately but accelerates wear on tires, bearings, and suspension over time."
+        },
+        {
+          "question": "Does installation position matter?",
+          "answer": "Yes. Rotation direction, axle placement, and positioning affect grip, noise, and wear patterns."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ РєРѕСЂРѕР±РєРё РїРµСЂРµРґР°С‡": {
+      "hero_h1": "Transmission Repair",
+      "hero_desc": "We eliminate jerks and delaysвЂ”smooth performance",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "When your transmission sends signals, don't ignore them",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Overheated fluid accelerates wear",
+          "slide_text": "Overheated transmission fluid accelerates clutch and bearing wear even without fault codes."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Dirty fluid shortens component life",
+          "slide_text": "Dirty fluid shortens component life and increases failure risk."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Electronic issues become mechanical",
+          "slide_text": "Electronic or hydraulic issues can gradually become mechanical damage."
+        }
+      ],
+      "price_list_title": "Transmission Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Manual transmission repair",
+          "item_price": "from 1,000 zЕ‚ (+ removal/installation)"
+        },
+        {
+          "item_title": "Automatic transmission repair",
+          "item_price": "from 2,000 zЕ‚"
+        },
+        {
+          "item_title": "CVT repair",
+          "item_price": "from 2,000 zЕ‚"
+        },
+        {
+          "item_title": "Transmission seal replacement",
+          "item_price": "from 350 zЕ‚"
+        },
+        {
+          "item_title": "Bearing replacement",
+          "item_price": "from 800 zЕ‚"
+        },
+        {
+          "item_title": "Synchronizer replacement",
+          "item_price": "from 1,500 zЕ‚"
+        },
+        {
+          "item_title": "Valve body repair / replacement",
+          "item_price": "from 800 zЕ‚"
+        },
+        {
+          "item_title": "Transmission control module repair or replacement",
+          "item_price": "from 800 zЕ‚"
+        },
+        {
+          "item_title": "Transmission fault diagnostics",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Manual transmission fluid change",
+          "item_price": "from 250 zЕ‚"
+        },
+        {
+          "item_title": "Automatic transmission fluid and filter change",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "CVT fluid change",
+          "item_price": "from 400 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why does the transmission shift with delays or jerks but show no error codes?",
+          "answer": "A transmission can operate in protective or adaptive modes without triggering obvious fault codes. The issue is often related to fluid pressure or early clutch wear."
+        },
+        {
+          "question": "Why are occasional jerks during shifts a problem?",
+          "answer": "Intermittent jerks usually signal the beginning of wear. At this stage, repairs are often simpler and less expensive."
+        },
+        {
+          "question": "Can service solve the issue instead of a full repair?",
+          "answer": "Sometimes, yes. In certain cases it's related to fluid condition or calibration. But only a proper inspection can determine whether it's maintenance or mechanical wear."
+        },
+        {
+          "question": "Why doesn't a fluid change always fix the problem?",
+          "answer": "If internal components are already worn, fresh fluid won't reverse mechanical damage."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ СЌР»РµРєС‚СЂРёРєРё, РіРµРЅРµСЂР°С‚РѕСЂР° Рё СЃС‚Р°СЂС‚РµСЂР°": {
+      "hero_h1": "Electrical, Alternator & Starter Repair",
+      "hero_desc": "We service individual components and integrated systems and find hidden issues that aren't obvious at first.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why small electrical glitches can turn into big repairs",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Voltage drops trigger faults",
+          "slide_text": "Voltage drops can trigger faults across multiple control modulesвЂ”what looks like several unrelated errors often has one root cause."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Repeated no-start situations fail starters",
+          "slide_text": "After repeated no-start situations, a failing starter can stop working completely."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Parasitic drain discharges battery",
+          "slide_text": "A parasitic drain can discharge your battery in just 1вЂ“2 nights."
+        }
+      ],
+      "price_list_title": "Electrical Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Battery replacement",
+          "item_price": "from 150 zЕ‚"
+        },
+        {
+          "item_title": "Alternator replacement (repair / brushes, bearings)",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Starter replacement",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Control module repair/replacement (ECU, ABS, ESP)",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Wiring repair/replacement",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Blower motor replacement",
+          "item_price": "from 150 zЕ‚"
+        },
+        {
+          "item_title": "Bulb replacement (headlights, fog lights, markers, interior)",
+          "item_price": "from 50 zЕ‚"
+        },
+        {
+          "item_title": "Power window repair",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Central locking repair",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Multimedia/camera/parking sensor installation or repair",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Parking sensor replacement",
+          "item_price": "from 200 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why does the battery die quickly even though it was recently replaced?",
+          "answer": "Most often the alternator isn't charging properly or there's a parasitic drain. A new battery simply carries the same electrical load."
+        },
+        {
+          "question": "Why does the car sometimes not start?",
+          "answer": "In early stages, worn contacts, starter components, or wiring can work inconsistently."
+        },
+        {
+          "question": "Why am I getting different electrical errors that don't seem related?",
+          "answer": "When voltage is unstable, control modules behave unpredictably. Multiple warning lights often point to one electrical supply issue."
+        },
+        {
+          "question": "Will replacing the alternator definitely solve charging problems?",
+          "answer": "Not always. If wiring, regulators, or connections aren't checked, even a new alternator can operate under unstable conditions."
+        }
+      ]
+    },
+    "Р Р°Р·РІР°Р»-СЃС…РѕР¶РґРµРЅРёРµ": {
+      "hero_h1": "Wheel Alignment",
+      "hero_desc": "We keep your car tracking straight and your tires wearing evenly.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Wheel alignmentвЂ”a small adjustment with big consequences",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Increases tire wear significantly",
+          "slide_text": "Incorrect alignment can increase tire wear by 20вЂ“40%, shortening their lifespan significantly."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Adds constant stress to steering",
+          "slide_text": "Even slight pulling adds constant stress to steering and suspension components."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Reduces stability at higher speeds",
+          "slide_text": "Poor alignment reduces stability at higher speeds and during cornering."
+        }
+      ],
+      "price_list_title": "Wheel Alignment Pricing",
+      "price_list": [
+        {
+          "item_title": "Front axle alignment",
+          "item_price": "200 zЕ‚"
+        },
+        {
+          "item_title": "Front + rear axle alignment",
+          "item_price": "250 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why does the car pull to one side even if the steering wheel looks straight?",
+          "answer": "The steering wheel can appear centered while the wheel angles (toe or camber) are still out of specification."
+        },
+        {
+          "question": "Why do I need alignment after suspension repairs?",
+          "answer": "Any suspension work changes wheel geometry. Even replacing a single component can shift angles enough to cause uneven wear."
+        },
+        {
+          "question": "Why are my tires wearing on the inside or outside edge?",
+          "answer": "That's a classic sign of incorrect camber or toe settings. Without correction, tires can wear out long before their normal lifespan."
+        },
+        {
+          "question": "How often should I check alignment?",
+          "answer": "After suspension repairs, after strong impacts (potholes, curbs), or whenever you notice pulling or uneven tire wear."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ СЂСѓР»РµРІРѕРіРѕ СѓРїСЂР°РІР»РµРЅРёСЏ": {
+      "hero_h1": "Steering System Repair",
+      "hero_desc": "Crisp, predictable response to every steering input.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "When precision fades, risk goes up",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Minor play increases response time",
+          "slide_text": "Even minor steering play adds fractions of a second to vehicle responseвЂ”critical in emergency situations."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Worn components accelerate wear",
+          "slide_text": "Worn steering components accelerate suspension wear and can lead to premature tire replacement."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Instability at higher speeds",
+          "slide_text": "Instability becomes more noticeable at higher speeds and during maneuvers."
+        }
+      ],
+      "price_list_title": "Steering Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Tie rod end replacement",
+          "item_price": "from 150 zЕ‚ each"
+        },
+        {
+          "item_title": "Tie rod replacement",
+          "item_price": "from 200 zЕ‚ each"
+        },
+        {
+          "item_title": "Steering rack replacement",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "Steering rack repair",
+          "item_price": "from 600 zЕ‚ (+ removal/installation)"
+        },
+        {
+          "item_title": "Boot replacement",
+          "item_price": "from 200 zЕ‚ each"
+        },
+        {
+          "item_title": "Power steering unit replacement",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Electro-hydraulic power steering pump replacement",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "Power steering system bleed",
+          "item_price": "from 100 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why does the steering feel less precise?",
+          "answer": "The problem may lie in the tie rods, steering rack, or power assist system. These components directly transfer your steering input to the wheels."
+        },
+        {
+          "question": "Why do I hear noises or feel resistance when turning?",
+          "answer": "This usually points to wear in mechanical components or an issue with the power steering system."
+        },
+        {
+          "question": "Why doesn't the steering wheel return to center?",
+          "answer": "Issues in the steering system or misalignment can prevent the wheel from returning smoothly to its neutral position."
+        },
+        {
+          "question": "Can this be fixed with an adjustment rather than a full repair?",
+          "answer": "Sometimes. Early-stage wear or minor settings can often be corrected without major repairs."
+        }
+      ]
+    },
+    "Р—Р°РјРµРЅР° Р“Р Рњ (СЂРµРјРµРЅСЊ, С†РµРїСЊ, СЂРѕР»РёРєРё)": {
+      "hero_h1": "Timing Belt and Chain Replacement",
+      "hero_desc": "Replacing your timing components on schedule helps prevent costly engine damage.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why timely replacement of timing components is critical",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Broken belt causes serious damage",
+          "slide_text": "A broken timing belt can cause serious damage to valves and pistons. Risk of failure rises sharply after 60,000вЂ“120,000 km."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Rollers wear before the belt",
+          "slide_text": "Rollers and tensioners often wear out before the belt or chain, making full replacement essential."
+        }
+      ],
+      "price_list_title": "Timing Service Pricing",
+      "price_list": [
+        {
+          "item_title": "Timing belt replacement (kit with rollers and water pump)",
+          "item_price": "from 1,200 zЕ‚"
+        },
+        {
+          "item_title": "Timing chain replacement (sprockets, guides, tensioners)",
+          "item_price": "from 1,500 zЕ‚"
+        },
+        {
+          "item_title": "Belt tensioner replacement",
+          "item_price": "from 400 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why do shops recommend timing service based on mileage?",
+          "answer": "Wear in timing components isn't always visible. Belts, rollers, and tensioners degrade gradually, and failures can occur without warning."
+        },
+        {
+          "question": "Do I need to replace rollers and tensioners with the belt?",
+          "answer": "Yes. Worn rollers or tensioners can damage a new belt or chain."
+        },
+        {
+          "question": "What's the difference between a belt and a chain?",
+          "answer": "Chains usually last longer but are not lifetime components. They can stretch, wear sprockets, and affect timing."
+        },
+        {
+          "question": "Could additional work appear during timing replacement?",
+          "answer": "We check all related components upfront and discuss any potential add-ons before starting."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ СЃРёСЃС‚РµРјС‹ РѕС…Р»Р°Р¶РґРµРЅРёСЏ": {
+      "hero_h1": "Cooling System Repair",
+      "hero_desc": "We keep your engine at the optimal temperatureвЂ”no overheating, even in traffic.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why the temperature gauge is more than just an icon",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Overheating damages cylinder head",
+          "slide_text": "Overheating can damage the cylinder head after only 1вЂ“2 incidents."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Small coolant loss disrupts balance",
+          "slide_text": "Losing 10вЂ“15% of coolant can disrupt engine temperature balance."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Hoses fail suddenly",
+          "slide_text": "Hoses and connections often fail suddenly, with no early warning signs."
+        }
+      ],
+      "price_list_title": "Cooling System Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Cooling radiator replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Heater core replacement",
+          "item_price": "from 800 zЕ‚"
+        },
+        {
+          "item_title": "Thermostat replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Expansion tank replacement",
+          "item_price": "from 150 zЕ‚"
+        },
+        {
+          "item_title": "Water pump replacement",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Cooling system flush",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Hose and clamp replacement",
+          "item_price": "from 100 zЕ‚"
+        },
+        {
+          "item_title": "Radiator/expansion tank cap replacement",
+          "item_price": "from 50 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why does the engine overheat only in traffic?",
+          "answer": "The cooling fan, thermostat, or radiator may struggle at low airflow. At highway speeds, natural airflow masks the issue."
+        },
+        {
+          "question": "Why is the coolant level dropping if there are no visible leaks?",
+          "answer": "Coolant can escape through micro-cracks, evaporate, or enter the engine. These leaks are often invisible until they cause overheating."
+        },
+        {
+          "question": "Why doesn't overheating always trigger a warning light?",
+          "answer": "Electronics don't always register brief overheating events. Damage can occur even without a dashboard alert."
+        },
+        {
+          "question": "How can I be sure the cooling issue is fixed?",
+          "answer": "The engine maintains stable temperatures under all conditions without spikes, overheating, or constant coolant top-ups."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ С‚СѓСЂР±РёРЅ": {
+      "hero_h1": "Turbocharger Repair",
+      "hero_desc": "We restore pull and stable engine performance.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why unstable boost accelerates wear and can cause engine damage",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Turbo spins at extreme speeds",
+          "slide_text": "A turbo spins at 150,000вЂ“250,000 rpmвЂ”minor wear can escalate quickly."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Early shaft play multiplies stress",
+          "slide_text": "Early shaft play multiplies stress on the shaft and bearings."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Oil starvation destroys turbo",
+          "slide_text": "Oil starvation can destroy a turbo in minutes."
+        }
+      ],
+      "price_list_title": "Turbo Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Turbocharger removal / installation",
+          "item_price": "from 800 zЕ‚"
+        },
+        {
+          "item_title": "Turbo repair / rebuild",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "EGR system cleaning (carbon removal)",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "Throttle body cleaning",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "PCV system flush/cleaning",
+          "item_price": "from 400 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Does a turbo really increase power without raising fuel consumption?",
+          "answer": "Yes. When the boost system works properly, the engine receives more air and runs efficiently."
+        },
+        {
+          "question": "What are the most common signs of a turbo problem?",
+          "answer": "Loss of power, oil leaks, blue or white smoke, whistling, or inconsistent acceleration are typical symptoms."
+        },
+        {
+          "question": "Do these signs always mean the turbo needs replacement?",
+          "answer": "No. Many issues are caused by leaks, sealing, sensors, or related components."
+        },
+        {
+          "question": "What's included in boost system diagnostics?",
+          "answer": "We check system tightness, turbo operation, sensors, oil supply, and intake."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ С‚СЂР°РЅСЃРјРёСЃСЃРёРё": {
+      "hero_h1": "Drivetrain Repair",
+      "hero_desc": "Reliable drivetrain performance in every driving mode.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "Why drivetrain health affects more than just acceleration",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Small play increases stress",
+          "slide_text": "Small play in drivetrain components increases stress on neighboring parts."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Worn bearings increase vibration",
+          "slide_text": "Worn bearings and CV joints gradually raise vibration and road noise."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Torque loss affects handling",
+          "slide_text": "Torque loss reduces performance and negatively impacts handling."
+        }
+      ],
+      "price_list_title": "Drivetrain Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "CV joint replacement (outer / inner)",
+          "item_price": "from 350 zЕ‚"
+        },
+        {
+          "item_title": "CV boot replacement",
+          "item_price": "from 350 zЕ‚"
+        },
+        {
+          "item_title": "Axle shaft (half-shaft) replacement",
+          "item_price": "from 350 zЕ‚"
+        },
+        {
+          "item_title": "Axle shaft seal replacement",
+          "item_price": "from 350 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Do drivetrain issues always require expensive repairs?",
+          "answer": "No. Often, replacing boots, seals, bearings, or CV joints is enough. Early diagnosis is key."
+        },
+        {
+          "question": "Why are drivetrain leaks dangerous?",
+          "answer": "Leaks indicate compromised protection. Fluid can drop faster, and dirt or moisture accelerates wear."
+        },
+        {
+          "question": "Which drivetrain components do you service?",
+          "answer": "We work on transfer cases, driveshafts, differentials, final drives, and axle shafts."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ РІС‹С…Р»РѕРїРЅРѕР№ СЃРёСЃС‚РµРјС‹": {
+      "hero_h1": "Exhaust System Repair",
+      "hero_desc": "Quiet, sealed exhaust, no leaks, no odors.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "When a failing exhaust works against your car",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Air leaks disrupt sensors",
+          "slide_text": "Air leaks can disrupt sensor readings. A damaged catalytic converter increases backpressure and reduces power."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Broken flex pipe raises vibration",
+          "slide_text": "A broken flex pipe raises vibration and accelerates wear on mounts and connections."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Worn components increase noise",
+          "slide_text": "Worn exhaust components increase noise and can introduce odors into the cabin."
+        }
+      ],
+      "price_list_title": "Exhaust Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Muffler repair/replacement",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Resonator replacement",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Exhaust system sealing",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Catalytic converter replacement",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "DPF removal",
+          "item_price": "from 1,200 zЕ‚"
+        },
+        {
+          "item_title": "Exhaust flex pipe replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Oxygen (lambda) sensor replacement",
+          "item_price": "from 200 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Do exhaust issues always require replacing the catalytic converter?",
+          "answer": "No. Often the problem is joints, gaskets, or individual components. Diagnostics always come first."
+        },
+        {
+          "question": "Can you replace just one part of the exhaust system?",
+          "answer": "Yes. We perform targeted repairs (flex pipe, gaskets, resonator) or full-system work only when needed."
+        },
+        {
+          "question": "Do you offer exhaust tuning?",
+          "answer": "Yes. We can install performance mufflers or modify your exhaust system to match your driving style."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ С‚РѕРїР»РёРІРЅРѕР№ СЃРёСЃС‚РµРјС‹": {
+      "hero_h1": "Fuel System Repair",
+      "hero_desc": "A clean, properly functioning fuel system.",
+      "hero_btn_text": "Book a service visit",
+      "reason_title": "What happens when your engine isn't getting enough fuel",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Dirty injectors reduce efficiency",
+          "slide_text": "Dirty injectors reduce combustion efficiency by 10вЂ“20%."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Unstable fuel pressure causes jerking",
+          "slide_text": "Unstable fuel pressure causes jerking and power dips."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Clogged filters strain pump",
+          "slide_text": "Clogged filters strain the fuel pump and accelerate wear."
+        }
+      ],
+      "price_list_title": "Fuel System Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Injector cleaning/flush",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "High-pressure fuel pump (HPFP) repair/replacement",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "Fuel filter replacement",
+          "item_price": "from 40 zЕ‚"
+        },
+        {
+          "item_title": "Fuel pump replacement",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Fuel pressure and fuel system diagnostics",
+          "item_price": "from 300 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why is the engine losing power without warning lights?",
+          "answer": "Fuel delivery issues aren't always flagged immediately. Dirty injectors or unstable pressure can reduce efficiency without triggering errors."
+        },
+        {
+          "question": "Can bad fuel cause lasting damage?",
+          "answer": "Yes. Contaminated fuel accelerates wear in injectors, filters, and pumps."
+        },
+        {
+          "question": "Why can fuel consumption increase unnoticed?",
+          "answer": "If injector spray patterns or pressure are off, the engine compensates with extra fuel."
+        },
+        {
+          "question": "What's included in fuel system diagnostics?",
+          "answer": "We evaluate fuel pressure, filter condition, injector performance, and pump operation."
+        }
+      ]
+    },
+    "РџСЂРµРґРїСЂРѕРґР°Р¶РЅР°СЏ РґРёР°РіРЅРѕСЃС‚РёРєР° Р°РІС‚Рѕ": {
+      "hero_h1": "Pre-Purchase Vehicle Inspection",
+      "hero_desc": "Car inspection before you buy вЂ” confidence before you sign",
+      "hero_btn_text": "Book a service appointment",
+      "reason_title": "A bad purchase can cost far more than the inspection",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Hidden defects are common",
+          "slide_text": "Hidden defects often lead to repairs in the first 1вЂ“2 months after purchase. The cost of inspection is minimal compared to post-purchase repairs."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Detect issues early",
+          "slide_text": "Even one detected defect can give leverage to negotiate a lower price."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Avoid costly purchases",
+          "slide_text": "An inspection lets you walk away from a questionable option before spending a penny."
+        }
+      ],
+      "price_list_title": "Pre-Purchase Inspection Pricing",
+      "price_list": [
+        {
+          "item_title": "Full vehicle systems check",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Tire pressure check + all fluid checks",
+          "item_price": "Included"
+        },
+        {
+          "item_title": "Visual inspection + scanner diagnostics",
+          "item_price": "Included"
+        },
+        {
+          "item_title": "Condition & cost consultation",
+          "item_price": "Included"
+        },
+        {
+          "item_title": "Endoscope inspection available",
+          "item_price": "Extra"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "What do you check?",
+          "answer": "Engine, transmission, suspension, brakes, electrical, cooling, plus a full technical inspection."
+        },
+        {
+          "question": "Do I get real numbers?",
+          "answer": "Yes. Estimated costs for repairs and parts accompany findings for confident decision-making."
+        },
+        {
+          "question": "Is it useful for used cars?",
+          "answer": "Absolutely. Even newer cars may have hidden defects."
+        },
+        {
+          "question": "Are you trying to sell me the car?",
+          "answer": "No. We provide an objective assessment; the choice is always yours."
+        }
+      ]
+    },
+    "РћР±СЃР»СѓР¶РёРІР°РЅРёРµ РєРѕРЅРґРёС†РёРѕРЅРµСЂР°": {
+      "hero_h1": "A/C Service",
+      "hero_desc": "Fast cooling and clean cabin air",
+      "hero_btn_text": "Book a service appointment",
+      "reason_title": "Protect your comfort with on-time A/C maintenance",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Refrigerant naturally leaks",
+          "slide_text": "Refrigerant can naturally leak 10вЂ“15% per year."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Low refrigerant strains compressor",
+          "slide_text": "Low refrigerant strains the compressor and shortens its lifespan."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Dirty evaporators reduce efficiency",
+          "slide_text": "Dirty evaporators reduce cooling efficiency and cause odors."
+        }
+      ],
+      "price_list_title": "A/C Service Pricing",
+      "price_list": [
+        {
+          "item_title": "A/C recharge",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "A/C cleaning",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Filter and system component replacement",
+          "item_price": "from 200 zЕ‚"
+        },
+        {
+          "item_title": "Leak diagnostics and repair",
+          "item_price": "from 300 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why is there a bad smell?",
+          "answer": "Bacteria and buildup on the evaporator affects comfort and health."
+        },
+        {
+          "question": "Do I need annual recharge?",
+          "answer": "Not always, but regular checks maintain performance and extend compressor life."
+        },
+        {
+          "question": "Can I just top off refrigerant?",
+          "answer": "Temporary fix onlyвЂ”full inspection ensures lasting performance."
+        },
+        {
+          "question": "What's included?",
+          "answer": "Leak check, refrigerant level, system cleaning, compressor performance evaluation."
+        }
+      ]
+    },
+    "Р РµРјРѕРЅС‚ Рё Р·Р°РјРµРЅР° СЃС†РµРїР»РµРЅРёСЏ": {
+      "hero_h1": "Clutch Repair & Replacement",
+      "hero_desc": "Smooth, predictable power transferвЂ”no jerking or slipping",
+      "hero_btn_text": "Book a service appointment",
+      "reason_title": "A worn clutch affects your car's reliability",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Slower response when pulling away",
+          "slide_text": "Slower response when pulling away and shifting gears."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Loss of precision increases transmission stress",
+          "slide_text": "Loss of clutch precision increases transmission stress."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Jerking and slipping accelerate wear",
+          "slide_text": "Jerking and slipping accelerate wear on flywheel and drivetrain components."
+        }
+      ],
+      "price_list_title": "Clutch Repair Pricing",
+      "price_list": [
+        {
+          "item_title": "Clutch kit replacement",
+          "item_price": "from 1200 zЕ‚"
+        },
+        {
+          "item_title": "Clutch slave cylinder replacement",
+          "item_price": "from 300 zЕ‚"
+        },
+        {
+          "item_title": "Clutch master cylinder replacement",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Clutch cable replacement",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "Dual-mass flywheel replacement",
+          "item_price": "from 1200 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Why does the clutch feel inconsistent?",
+          "answer": "Friction material and mechanisms wear gradually, causing unpredictable engagement."
+        },
+        {
+          "question": "Can I delay repairs?",
+          "answer": "Careful driving helps but doesn't stop wear; transmission and flywheel remain at risk."
+        },
+        {
+          "question": "Why does the clutch affect the transmission?",
+          "answer": "It transfers torque smoothlyвЂ”if faulty, the transmission takes shocks and overloads."
+        },
+        {
+          "question": "When is the right time to replace?",
+          "answer": "Early replacement reduces repair scope and prevents costly drivetrain issues."
+        }
+      ]
+    },
+    "РЈСЃР»СѓРіРё СЌРІР°РєСѓР°С‚РѕСЂР°": {
+      "hero_h1": "Tow Truck Services",
+      "hero_desc": "Fast, careful towing, no effort required.",
+      "hero_btn_text": "Book a service appointment",
+      "reason_title": "When to call a tow truck",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Driving worsens repairs",
+          "slide_text": "Driving with a mechanical issue worsens eventual repairs."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Incorrect loading damages car",
+          "slide_text": "Incorrect loading can damage suspension, bumpers, or drivetrain."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "After breakdown or accident",
+          "slide_text": "After a breakdown or accident, secure transport preserves the vehicle and prevents further damage."
+        }
+      ],
+      "price_list_title": "Tow Service Pricing",
+      "price_list": [
+        {
+          "item_title": "Emergency towing for vehicles of any category",
+          "item_price": "from 250 zЕ‚"
+        },
+        {
+          "item_title": "Transport to the shop and back",
+          "item_price": "from 400 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Can you tow my car from an underground garage?",
+          "answer": "Yes. We handle underground garages and tricky locations safely, using the method best suited to prevent damage."
+        },
+        {
+          "question": "Can you pick up a car from an accident scene?",
+          "answer": "Yes. We tow vehicles from accident sites fully legally, including handling paperwork."
+        },
+        {
+          "question": "What determines the towing price?",
+          "answer": "Price depends on distance, vehicle weight, and loading complexity. We provide a full quote upfront."
+        },
+        {
+          "question": "Do I need to ride along?",
+          "answer": "No. Simply hand the keys to our driver. We'll deliver the vehicle to our shop and stay in contact."
+        }
+      ]
+    },
+    "Р”РµС‚РµР№Р»РёРЅРі": {
+      "hero_h1": "Auto Detailing",
+      "hero_desc": "Professional car detailingвЂ”like-new look and long-lasting paint protection",
+      "hero_btn_text": "Book a service appointment",
+      "reason_title": "Detailing keeps your car looking its best",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Paint loses shine and protection",
+          "slide_text": "Paint loses shine and protection from sun, dirt, and road salt in months."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Small scratches accumulate",
+          "slide_text": "Small scratches accumulate over time and become more noticeable."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Clear coat fades faster",
+          "slide_text": "Clear coat fades faster without protection, and headlights can become cloudy."
+        }
+      ],
+      "price_list_title": "Detailing Services Pricing",
+      "price_list": [
+        {
+          "item_title": "Interior deep clean",
+          "item_price": "from 1200 zЕ‚"
+        },
+        {
+          "item_title": "Paint polishing",
+          "item_price": "from 1600 zЕ‚"
+        },
+        {
+          "item_title": "Paint protection coatings",
+          "item_price": "from 900 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "What's better: hard wax or ceramic coating?",
+          "answer": "Wax gives short-term shine and protection; ceramic coating lasts longer. We advise based on your car and usage."
+        },
+        {
+          "question": "Is polishing necessary if paint looks fine?",
+          "answer": "YesвЂ”micro-scratches accumulate over time, dulling color depth. Polishing restores vibrancy."
+        },
+        {
+          "question": "Why protect headlights with film?",
+          "answer": "Headlights face constant wear from sand, dirt, and chemicals. Film prevents hazing and scratches."
+        },
+        {
+          "question": "How long does detailing last?",
+          "answer": "Duration depends on service and usage. Protective coatings extend results beyond a standard wash."
+        }
+      ]
+    },
+    "Р§РёРї-С‚СЋРЅРёРЅРі, AdBlue, DPF, EGR, EURO 2": {
+      "hero_h1": "Chip Tuning, AdBlue, DPF, EGR, EURO 2",
+      "hero_desc": "More pull, stable performance, and no constant warning lights",
+      "hero_btn_text": "Book a service appointment",
+      "reason_title": "Unlock your engine's potential",
+      "reason_slider": [
+        {
+          "slide_number": "Reason 1",
+          "slide_title": "Stage 1 increases power",
+          "slide_text": "Stage 1 increases power and torque without hardware changes."
+        },
+        {
+          "slide_number": "Reason 2",
+          "slide_title": "Software optimization reduces strain",
+          "slide_text": "Software optimization reduces strain in daily driving."
+        },
+        {
+          "slide_number": "Reason 3",
+          "slide_title": "Faulty systems trigger limp mode",
+          "slide_text": "Faulty DPF, EGR, or AdBlue systems can trigger limp mode."
+        }
+      ],
+      "price_list_title": "Chip Tuning Service Pricing",
+      "price_list": [
+        {
+          "item_title": "ECU tuning and calibration",
+          "item_price": "from 400 zЕ‚"
+        },
+        {
+          "item_title": "Cleaning and repair of AdBlue, DPF, and EGR systems",
+          "item_price": "from 600 zЕ‚"
+        },
+        {
+          "item_title": "Help with meeting emissions requirements",
+          "item_price": "from 600 zЕ‚"
+        }
+      ],
+      "faq_title": "FAQ",
+      "faq_list": [
+        {
+          "question": "Is chip tuning safe?",
+          "answer": "Yes, when done considering engine condition. We tune within safe limits."
+        },
+        {
+          "question": "Is it legal?",
+          "answer": "Yes. All work is performed with owner approval."
+        },
+        {
+          "question": "Can you clear errors without fixing the system?",
+          "answer": "Temporarily yes, but root cause must be addressed."
+        },
+        {
+          "question": "Stage 1 vs Stage 2/3?",
+          "answer": "Stage 1 is software-only; Stage 2/3 includes hardware. Choice depends on goals and engine condition."
+        }
+      ]
+    }
+  }
+}

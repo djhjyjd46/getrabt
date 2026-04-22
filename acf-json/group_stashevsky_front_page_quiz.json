@@ -1,0 +1,234 @@
+{
+  "key": "group_stashevsky_front_page_quiz",
+  "title": "Front Page Quiz",
+  "fields": [
+    {
+      "key": "field_stashevsky_quiz_tab_general",
+      "label": "General",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_stashevsky_quiz_subtitle",
+      "label": "Subtitle",
+      "name": "quiz_subtitle",
+      "type": "text",
+      "default_value": "получите бесплатную диагностику!"
+    },
+    {
+      "key": "field_stashevsky_quiz_title",
+      "label": "Title",
+      "name": "quiz_title",
+      "type": "text",
+      "default_value": "Разберём ситуацию с автомобилем за 2 минуты"
+    },
+    {
+      "key": "field_stashevsky_quiz_description",
+      "label": "Description",
+      "name": "quiz_description",
+      "type": "textarea",
+      "default_value": "Ответьте на несколько вопросов, и мы подскажем, с чем может быть связана проблема и какие действия предпринять в вашем случае"
+    },
+    {
+      "key": "field_stashevsky_quiz_benefits_text",
+      "label": "Benefits Text",
+      "name": "quiz_benefits_text",
+      "type": "text",
+      "default_value": "Получите бесплатную 30-минутную компьютерную диагностику вашего автомобиля в сервисе"
+    },
+    {
+      "key": "field_stashevsky_quiz_button_text",
+      "label": "Open Quiz Button Text",
+      "name": "quiz_button_text",
+      "type": "text",
+      "default_value": "Ответить на вопросы"
+    },
+    {
+      "key": "field_stashevsky_quiz_background_image",
+      "label": "Quiz Background Image",
+      "name": "quiz_background_image",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all",
+      "mime_types": ""
+    },
+    {
+      "key": "field_stashevsky_quiz_next_button_text",
+      "label": "Next Button Text",
+      "name": "quiz_next_button_text",
+      "type": "text",
+      "default_value": "Продолжить"
+    },
+    {
+      "key": "field_stashevsky_quiz_prev_button_text",
+      "label": "Back Button Text",
+      "name": "quiz_prev_button_text",
+      "type": "text",
+      "default_value": "Назад"
+    },
+    {
+      "key": "field_stashevsky_quiz_tab_questions",
+      "label": "Questions",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_stashevsky_quiz_questions",
+      "label": "Questions",
+      "name": "quiz_questions",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Add Question",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_quiz_question_text",
+          "label": "Question Text",
+          "name": "question_text",
+          "type": "text"
+        },
+        {
+          "key": "field_stashevsky_quiz_selection_type",
+          "label": "Selection Type",
+          "name": "selection_type",
+          "type": "select",
+          "choices": {
+            "radio": "Single choice (Radio)",
+            "checkbox": "Multiple choice (Checkbox)"
+          },
+          "default_value": "radio",
+          "ui": 1
+        },
+        {
+          "key": "field_stashevsky_quiz_options",
+          "label": "Options",
+          "name": "options",
+          "type": "repeater",
+          "layout": "table",
+          "button_label": "Add Option",
+          "sub_fields": [
+            {
+              "key": "field_stashevsky_quiz_option_text",
+              "label": "Option Text",
+              "name": "option_text",
+              "type": "text"
+            },
+            {
+              "key": "field_stashevsky_quiz_option_is_default",
+              "label": "Checked by default?",
+              "name": "is_default",
+              "type": "true_false",
+              "ui": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "field_stashevsky_quiz_tab_final",
+      "label": "Final Step",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_stashevsky_quiz_final_title",
+      "label": "Final Title",
+      "name": "final_title",
+      "type": "text",
+      "default_value": "Мы уже можем предположить возможную причину и подходящий формат диагностики"
+    },
+    {
+      "key": "field_stashevsky_quiz_final_description",
+      "label": "Final Description",
+      "name": "final_description",
+      "type": "textarea",
+      "default_value": "Чтобы точно определить проблему и предложить решение, специалисту нужно задать вам 2-3 уточняющих вопроса"
+    },
+    {
+      "key": "field_stashevsky_quiz_final_bullets",
+      "label": "Bullet Points",
+      "name": "final_bullets",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Bullet",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_quiz_bullet_text",
+          "label": "Bullet Text",
+          "name": "bullet_text",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "field_stashevsky_quiz_name_placeholder",
+      "label": "Name Placeholder",
+      "name": "name_placeholder",
+      "type": "text",
+      "default_value": "Имя"
+    },
+    {
+      "key": "field_stashevsky_quiz_phone_placeholder",
+      "label": "Phone Placeholder",
+      "name": "phone_placeholder",
+      "type": "text",
+      "default_value": "Телефон"
+    },
+    {
+      "key": "field_stashevsky_quiz_submit_btn",
+      "label": "Submit Button Text",
+      "name": "submit_btn_text",
+      "type": "text",
+      "default_value": "Получить консультацию"
+    },
+    {
+      "key": "field_stashevsky_quiz_consent_text",
+      "label": "Consent Text (before link)",
+      "name": "consent_text",
+      "type": "text",
+      "default_value": "Я соглашаюсь с"
+    },
+    {
+      "key": "field_stashevsky_quiz_privacy_text",
+      "label": "Privacy Link Text",
+      "name": "privacy_link_text",
+      "type": "text",
+      "default_value": "Политикой конфиденциальности"
+    },
+    {
+      "key": "field_stashevsky_quiz_privacy_url",
+      "label": "Privacy Link URL",
+      "name": "privacy_link_url",
+      "type": "text",
+      "default_value": "#"
+    },
+    {
+      "key": "field_stashevsky_quiz_final_note",
+      "label": "Final Note",
+      "name": "final_note",
+      "type": "text",
+      "default_value": "Диагностика бесплатна независимо от вашего решения о дальнейшем ремонте"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Dynamic content for the Quiz section",
+  "show_in_rest": 0
+}

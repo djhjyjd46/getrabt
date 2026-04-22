@@ -1,0 +1,327 @@
+{
+    "key": "group_stashevsky_theme_options",
+    "title": "General Theme Options",
+    "fields": [
+        {
+            "key": "field_stashevsky_logo",
+            "label": "Logo",
+            "name": "logo",
+            "type": "image",
+            "return_format": "url"
+        },
+        {
+            "key": "field_stashevsky_phones",
+            "label": "Phones",
+            "name": "phones",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add phone",
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_phone_number",
+                    "label": "Phone number",
+                    "name": "phone_number",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_stashevsky_addresses",
+            "label": "Addresses",
+            "name": "addresses",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add address",
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_address_text",
+                    "label": "Address Text",
+                    "name": "address_text",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_stashevsky_address",
+            "label": "Header address",
+            "name": "address",
+            "type": "text",
+            "default_value": "Mokotów, Ojcowska 2"
+        },
+        {
+            "key": "field_stashevsky_email",
+            "label": "Email",
+            "name": "email",
+            "type": "email",
+            "default_value": "info@remzone.pl"
+        },
+        {
+            "key": "field_stashevsky_requisites",
+            "label": "Requisites",
+            "name": "requisites",
+            "type": "textarea",
+            "default_value": "ИНН / Regon / KRS"
+        },
+        {
+            "key": "field_stashevsky_callback_modal_title",
+            "label": "Callback modal title",
+            "name": "callback_modal_title",
+            "type": "text",
+            "default_value": "Оставить заявку"
+        },
+        {
+            "key": "field_stashevsky_callback_modal_subtitle",
+            "label": "Callback modal subtitle",
+            "name": "callback_modal_subtitle",
+            "type": "text",
+            "default_value": "Мы свяжемся с вами в ближайшее время"
+        },
+        {
+            "key": "field_stashevsky_callback_form_name_placeholder",
+            "label": "Callback form name placeholder",
+            "name": "callback_form_name_placeholder",
+            "type": "text",
+            "default_value": "Имя"
+        },
+        {
+            "key": "field_stashevsky_callback_form_phone_placeholder",
+            "label": "Callback form phone placeholder",
+            "name": "callback_form_phone_placeholder",
+            "type": "text",
+            "default_value": "Телефон"
+        },
+        {
+            "key": "field_stashevsky_callback_form_submit_text",
+            "label": "Callback form submit button text",
+            "name": "callback_form_submit_text",
+            "type": "text",
+            "default_value": "Отправить заявку"
+        },
+        {
+            "key": "field_stashevsky_callback_form_consent_text",
+            "label": "Callback form consent text",
+            "name": "callback_form_consent_text",
+            "type": "text",
+            "default_value": "Я соглашаюсь с"
+        },
+        {
+            "key": "field_stashevsky_callback_form_privacy_text",
+            "label": "Callback form privacy link text",
+            "name": "callback_form_privacy_text",
+            "type": "text",
+            "default_value": "Политикой конфиденциальности"
+        },
+        {
+            "key": "field_stashevsky_footer_copyright_text",
+            "label": "Footer copyright text",
+            "name": "footer_copyright_text",
+            "type": "text",
+            "default_value": "Все права защищены."
+        },
+        {
+            "key": "field_stashevsky_footer_privacy_link_text",
+            "label": "Footer privacy link text",
+            "name": "footer_privacy_link_text",
+            "type": "text",
+            "default_value": "Политика конфиденциальности"
+        },
+        {
+            "key": "field_stashevsky_breadcrumbs_title",
+            "label": "Breadcrumbs title",
+            "name": "breadcrumbs_title",
+            "type": "text",
+            "default_value": "Главная"
+        },
+        {
+            "key": "field_stashevsky_footer_service",
+            "label": "Footer service",
+            "name": "opt_services_title",
+            "type": "text",
+            "default_value": "Услуги"
+        },
+        {
+            "key": "field_stashevsky_consent_text",
+            "label": "Consent text",
+            "name": "consent_text",
+            "type": "text",
+            "default_value": "Я соглашаюсь с"
+        },
+        {
+            "key": "field_stashevsky_name_placeholder",
+            "label": "Form name placeholder",
+            "name": "form_name_placeholder",
+            "type": "text",
+            "default_value": "Имя"
+        },
+        {
+            "key": "field_stashevsky_phone_placeholder",
+            "label": "Form phone placeholder",
+            "name": "form_phone_placeholder",
+            "type": "text",
+            "default_value": "Телефон"
+        },
+        {
+            "key": "field_stashevsky_message_placeholder",
+            "label": "Problem form message placeholder",
+            "name": "form_message_placeholder",
+            "type": "text",
+            "default_value": "Что беспокоит? (Необязательно)"
+        },
+        {
+            "key": "field_stashevsky_comment_placeholder",
+            "label": "Form comment placeholder",
+            "name": "form_comment_placeholder",
+            "type": "text",
+            "default_value": "Комментарий (необязательно)"
+        },
+        {
+            "key": "field_stashevsky_privacy_link_url",
+            "label": "Privacy link URL",
+            "name": "privacy_link_url",
+            "type": "url",
+            "default_value": "http://remzone-3/privacy-policy/"
+        },
+        {
+            "key": "field_stashevsky_privacy_link_text",
+            "label": "Privacy link text",
+            "name": "privacy_link_text",
+            "type": "text",
+            "default_value": "Политикой конфиденциальности"
+        },
+        {
+            "key": "field_stashevsky_footer_menu",
+            "label": "Footer menu",
+            "name": "opt_menu_title",
+            "type": "text",
+            "default_value": "Меню"
+        },
+        {
+            "key": "field_stashevsky_footer_all_services",
+            "label": "Footer all services",
+            "name": "opt_all_services_text",
+            "type": "text",
+            "default_value": "Все услуги"
+        },
+        {
+            "key": "field_stashevsky_footer_all_services_link",
+            "label": "Footer all services link",
+            "name": "opt_all_services_link",
+            "type": "url",
+            "default_value": "https://rem.fastup.by/ru/services/"
+        },
+        {
+            "key": "field_stashevsky_footer_privacy_link_url",
+            "label": "Footer privacy link URL",
+            "name": "footer_privacy_link_url",
+            "type": "url",
+            "default_value": ""
+        },
+        {
+            "key": "field_stashevsky_404_title",
+            "label": "404 page title",
+            "name": "page_404_title",
+            "type": "text",
+            "default_value": "Ой, здесь мы не можем записать вас на диагностику"
+        },
+        {
+            "key": "field_stashevsky_404_subtitle",
+            "label": "404 page subtitle",
+            "name": "page_404_subtitle",
+            "type": "textarea",
+            "default_value": "Пожалуйста, вернитесь на главную страницу и попробуйте снова"
+        },
+        {
+            "key": "field_stashevsky_404_button_text",
+            "label": "404 page button text",
+            "name": "page_404_button_text",
+            "type": "text",
+            "default_value": "На главную страницу"
+        },
+        {
+            "key": "field_stashevsky_404_footer_text",
+            "label": "404 page footer text",
+            "name": "page_404_footer_text",
+            "type": "text",
+            "default_value": "Все права защищены"
+        },
+        {
+            "key": "field_stashevsky_thank_you_title_option",
+            "label": "Thank You page title",
+            "name": "thank_you_title",
+            "type": "text",
+            "default_value": "Спасибо! Ваша заявка отправлена"
+        },
+        {
+            "key": "field_stashevsky_thank_you_subtitle_option",
+            "label": "Thank You page subtitle",
+            "name": "thank_you_subtitle",
+            "type": "textarea",
+            "default_value": "Мы свяжемся с вами в ближайшее время и ответим на все вопросы"
+        },
+        {
+            "key": "field_stashevsky_thank_you_button_text_option",
+            "label": "Thank You page button text",
+            "name": "thank_you_button_text",
+            "type": "text",
+            "default_value": "Вернуться обратно"
+        },
+        {
+            "key": "field_stashevsky_thank_you_footer_text_option",
+            "label": "Thank You page footer text",
+            "name": "thank_you_footer_text",
+            "type": "text",
+            "default_value": "Все права защищены"
+        },
+        {
+            "key": "field_stashevsky_languages",
+            "label": "Languages",
+            "name": "languages",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add language",
+            "instructions": "Add site languages. The first language in the list is the default.",
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_lang_code",
+                    "label": "Code",
+                    "name": "lang_code",
+                    "type": "text",
+                    "instructions": "ISO 639-1: ru, pl, ua, en …",
+                    "placeholder": "ru"
+                },
+                {
+                    "key": "field_stashevsky_lang_name",
+                    "label": "Name",
+                    "name": "lang_name",
+                    "type": "text",
+                    "placeholder": "Русский"
+                },
+                {
+                    "key": "field_stashevsky_lang_is_default",
+                    "label": "Default",
+                    "name": "lang_is_default",
+                    "type": "true_false",
+                    "message": "Is this the default language?"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "stashevsky-theme-options"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "General theme settings like logo and contacts",
+    "show_in_rest": 0
+}

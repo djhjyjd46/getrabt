@@ -1,0 +1,64 @@
+{
+  "key": "group_stashevsky_front_page_reviews",
+  "title": "Front Page Reviews",
+  "fields": [
+    {
+      "key": "field_stashevsky_reviews_title",
+      "label": "Section Title",
+      "name": "reviews_title",
+      "type": "text",
+      "default_value": "1300+ клиентов выбрали Remzone как свой постоянный автосервис"
+    },
+    {
+      "key": "field_stashevsky_reviews_list",
+      "label": "Reviews List",
+      "name": "reviews_list",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Review Image",
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_review_image",
+          "label": "Review Image",
+          "name": "review_image",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "medium",
+          "library": "all"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ],
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "service"
+      }
+    ],
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "templates/template-about.php"
+      }
+    ]
+  ],
+  "menu_order": 1,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Reviews slider (images list)",
+  "show_in_rest": 0
+}

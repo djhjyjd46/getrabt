@@ -1,0 +1,73 @@
+{
+  "key": "group_services_diagnostic_cta_settings",
+  "title": "CTA Диагностика (Услуги)",
+  "fields": [
+    {
+      "key": "field_service_diag_title",
+      "label": "Заголовок CTA",
+      "name": "service_diag_title",
+      "type": "text",
+      "required": 0,
+      "default_value": "Начни ремонт с точной диагностики"
+    },
+    {
+      "key": "field_service_diag_subtitle",
+      "label": "Подзаголовок CTA",
+      "name": "service_diag_subtitle",
+      "type": "textarea",
+      "required": 0,
+      "default_value": "Бесплатная диагностика автомобиля за 30 минут. Выявим проблемы и сэкономим вам тысячи на ремонте",
+      "rows": 3
+    },
+    {
+      "key": "field_service_diag_btn_text",
+      "label": "Текст кнопки CTA",
+      "name": "service_diag_btn_text",
+      "type": "text",
+      "required": 0,
+      "default_value": "Записаться на диагностику"
+    },
+    {
+      "key": "field_service_diag_image_desktop",
+      "label": "Изображение (Десктоп)",
+      "name": "service_diag_image_desktop",
+      "type": "image",
+      "required": 0,
+      "return_format": "url",
+      "preview_size": "medium"
+    },
+    {
+      "key": "field_service_diag_image_tablet",
+      "label": "Изображение (Планшет/Мобайл)",
+      "name": "service_diag_image_tablet",
+      "type": "image",
+      "required": 0,
+      "return_format": "url",
+      "preview_size": "medium"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "services-settings"
+      }
+    ],
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "service"
+      }
+    ]
+  ],
+  "menu_order": 3,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "modified": 1712147000
+}

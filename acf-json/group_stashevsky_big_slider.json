@@ -1,0 +1,124 @@
+{
+    "key": "group_stashevsky_big_slider",
+    "title": "Big Slider",
+    "fields": [
+        {
+            "key": "field_stashevsky_big_slider_slides",
+            "label": "Слайды",
+            "name": "big_slider_slides",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Слайды большого слайдера. Каждый слайд содержит фоновое изображение, заголовок и описание.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "pagination": 0,
+            "min": -1,
+            "max": 10,
+            "collapsed": "field_stashevsky_slide_heading",
+            "button_label": "Добавить слайд",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_stashevsky_slide_image",
+                    "label": "Фоновое изображение",
+                    "name": "slide_image",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Рекомендуемый размер: 1920×768px",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "url",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "mime_types": "jpg,jpeg,png,webp",
+                    "min_width": 0,
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_width": 0,
+                    "max_height": 0,
+                    "max_size": 0,
+                    "parent_repeater": "field_stashevsky_big_slider_slides"
+                },
+                {
+                    "key": "field_stashevsky_slide_heading",
+                    "label": "Заголовок слайда",
+                    "name": "slide_heading",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": 120,
+                    "placeholder": "Ремонтируем сложные случаи, от которых отказываются другие",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_stashevsky_big_slider_slides"
+                },
+                {
+                    "key": "field_stashevsky_slide_description",
+                    "label": "Описание слайда",
+                    "name": "slide_description",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "new_lines": "br",
+                    "maxlength": 300,
+                    "placeholder": "Кофе, прохладительные напитки, печенье, диваны, большой экран и PlayStation 5 — можно с удовольствием подождать окончания работ",
+                    "rows": 3,
+                    "parent_repeater": "field_stashevsky_big_slider_slides"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "service"
+            }
+        ]
+    ],
+    "menu_order": 50,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Поля для управления большим слайдером на главной странице",
+    "show_in_rest": 0,
+    "modified": 1775922932
+}

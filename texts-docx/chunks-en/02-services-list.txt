@@ -1,0 +1,47 @@
+﻿Services
+Headline:
+All services—from routine maintenance to complex engine repairs-in one place, with fair pricing and  up to 12- month warranity
+Services:
+Computer diagnostics
+Suspension repair
+Engine repair and service
+Routine maintenance (oil and filters)
+Brake system repair
+Tire service
+Transmission repair
+Electrical repairs(wiring, alternator, and starter)
+Wheel alignment
+Steering system repair
+Timing service (belt/chain/tensioners & rollers)
+Cooling system repair
+Turbo repair
+Drivetrain repair
+Exhaust system repair
+Fuel system repair
+Pre-purchase inspection
+A/C service
+Clutch repair and replacement
+Towing 
+Detailing
+Chip tuning; AdBlue
+ DPF, EGR services;
+ Euro 2
+Lead form:
+Form headline
+Questions about your car?
+Subheadline
+We’ll run a free diagnostic and recommend the best repair plan for your situation.
+Form fields
+Phone
+Comment (optional)
+CTA: Book a diagnostic
+Microcopy under button
+Free diagnostic .No obligation . Reply within 30 seconds
+
+
+
+
+
+
+
+

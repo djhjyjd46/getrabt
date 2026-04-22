@@ -1,0 +1,109 @@
+{
+  "key": "group_stashevsky_front_page_advantage",
+  "title": "Front Page Advantage",
+  "fields": [
+    {
+      "key": "field_stashevsky_advantage_heading",
+      "label": "Заголовок секции",
+      "name": "advantage_heading",
+      "type": "text",
+      "placeholder": "Сохранили деньги на авторемонте 5000+ автовладельцам",
+      "instructions": "Заголовок над слайдером"
+    },
+    {
+      "key": "field_stashevsky_advantage_image_mobile",
+      "label": "Advantage image (mobile & tablet)",
+      "name": "advantage_image_mobile",
+      "type": "image",
+      "return_format": "array",
+      "preview_size": "medium",
+      "library": "all",
+      "mime_types": "",
+      "instructions": "Отображается на мобильных устройствах и планшетах (до 1366px)"
+    },
+    {
+      "key": "field_stashevsky_advantage_image_desktop",
+      "label": "Advantage image (laptop & desktop)",
+      "name": "advantage_image_desktop",
+      "type": "image",
+      "return_format": "array",
+      "preview_size": "medium",
+      "library": "all",
+      "mime_types": "",
+      "instructions": "Отображается на ноутбуках и десктопах (1366px и выше)"
+    },
+    {
+      "key": "field_stashevsky_advantage_cards",
+      "label": "Карточки преимуществ",
+      "name": "cards",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Добавить карточку",
+      "min": 1,
+      "max": 10,
+      "collapsed": "",
+      "rows_per_page": 20,
+      "sub_fields": [
+        {
+          "key": "field_stashevsky_card_title",
+          "label": "Заголовок",
+          "name": "title",
+          "type": "text",
+              "placeholder": "",
+          "prepend": "",
+          "append": ""
+        },
+        {
+          "key": "field_stashevsky_card_image",
+          "label": "Изображение для слайда",
+          "name": "image",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "medium",
+          "library": "all"
+        },
+        {
+          "key": "field_stashevsky_card_items",
+          "label": "Пункты",
+          "name": "items",
+          "type": "repeater",
+          "layout": "table",
+          "button_label": "Добавить пункт",
+          "min": 1,
+          "max": 5,
+          "collapsed": "",
+          "rows_per_page": 5,
+          "sub_fields": [
+            {
+              "key": "field_stashevsky_item_text",
+              "label": "Текст",
+              "name": "text",
+              "type": "textarea",
+              "new_lines": "br",
+              "placeholder": "",
+              "maxlength": "",
+              "rows": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 20,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": ""
+}
